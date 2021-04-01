@@ -3,6 +3,6 @@ Welcome to the LotsMoreFood-1.16.1 wiki! This article aims to show you how to us
 ## Table Of Contents
 - [Items](items "Open `items`")
 - [Blocks](blocks "Open `blocks`")
-- [Plants](plants"Open `plants`")
-- [World Generation](world_generation"Open `world_generation`")
+- [Plants](plants "Open `plants`")
+- [World Generation](world_generation "Open `world_generation`")
 - [Other](other "Open `other`")
