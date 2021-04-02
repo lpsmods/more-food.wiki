@@ -1,8 +1,8 @@
 ## Lot's More Food Items
 ### Supported Editions
-- [Forge Edition](forge_edition "open `forge_edition`")
-- [Addon Edition](addon_edition "open `addon_edition`")
-- [Datapack Edition](datapack_edition "open `datapack_edition`")
+- [Forge Edition](edition#forge_edition "open `forge_edition`")
+- [Addon Edition](edition#addon_edition "open `addon_edition`")
+- [Datapack Edition](edition#datapack_edition  "open `datapack_edition`")
 
 ### List of all items
 - [Americano](coffee "Click for more info")
