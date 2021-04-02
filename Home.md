@@ -6,3 +6,5 @@ Welcome to the LotsMoreFood-1.16.1 wiki! This article aims to show you how to us
 - [Plants](Plants "Open `plants`")
 - [World Generation](World%20Generation "Open `world_generation`")
 - [Other](Other "Open `other`")
+
+[Back to top](#)
