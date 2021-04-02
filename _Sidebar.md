@@ -1,5 +1,3 @@
-![pack_icon](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/pack_icon.png?raw=true)
-
 # Lot's More Food Wiki
 
 **Current developers**
