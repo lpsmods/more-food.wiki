@@ -1,7 +1,7 @@
 ## Lot's More Food Blocks
 ### Supported Editions
 - [Forge Edition](Editions#Forge%20Edition "open `forge_edition`")
-    - Includes [Stove Block](Stove%20Block "open `Stove Block`")
+    - Includes [Stove](#Stove "go to `Stove`")
 - [Addon Edition](Editions#Addon%20Edition "open `addon_edition`")
 - [Datapack Edition](Editions#Datapack%20Edition "open `datapack_edition`")
     - only cake blocks
@@ -9,37 +9,377 @@
 [Back to top](#)
 
 ### List of all Blocks
-- [Apple Block](Compressed%20Blocks "Click for more info")
-- [Baked Potato Block](Compressed%20Blocks "Click for more info")
-- [Banana Block](Compressed%20Blocks "Click for more info")
-- [Beef Block](Compressed%20Blocks "Click for more info")
-- [Carrot Block](Compressed%20Blocks "Click for more info")
-- [Chicken Block](Compressed%20Blocks "Click for more info")
-- [Cooked Beef Block](Compressed%20Blocks "Click for more info")
-- [Cooked Chicken Block](Compressed%20Blocks "Click for more info")
-- [Cooked Mutton Block](Compressed%20Blocks "Click for more info")
-- [Cooked Rabbit Block](Compressed%20Blocks "Click for more info")
-- [Cooked Squid Block](Compressed%20Blocks "Click for more info")
-- [Cookie Block](Compressed%20Blocks "Click for more info")
-- [Dark Chocolate Block](Compressed%20Blocks "Click for more info")
-- [Golden Apple Block](Compressed%20Blocks "Click for more info")
-- [Grape Block](Compressed%20Blocks "Click for more info")
-- [Hops Block](Compressed%20Blocks "Click for more info")
-- [Lemon Block](Compressed%20Blocks "Click for more info")
-- [Milk Chocolate Block](Compressed%20Blocks "Click for more info")
-- [Mutton Block](Compressed%20Blocks "Click for more info")
-- [Olive Block](Compressed%20Blocks "Click for more info")
-- [Orange Block](Compressed%20Blocks "Click for more info")
-- [Plum Block](Compressed%20Blocks "Click for more info")
-- [Potato Block](Compressed%20Blocks "Click for more info")
-- [Rabbit Block](Compressed%20Blocks "Click for more info")
-- [Raspberry Block](Compressed%20Blocks "Click for more info")
-- [Squid Block](Compressed%20Blocks "Click for more info")
-- [Strawberry Block](Compressed%20Blocks "Click for more info")
-- [Tomato Block](Compressed%20Blocks "Click for more info")
-- [White Chocolate Block](Compressed%20Blocks "Click for more info")
-- [Chocolate Cake Block](Cake%20Block "Click for more info")
-- [Rainbow Cake Block](Cake%20Block "Click for more info")
-- [Red White Blue Cake Block](Cake%20Block "Click for more info")
+
+{img}
+
+#### Apple Block
+- Destroy Time; 0.2
+- Explosion Resistance; 0
+- Breakonpush; true
+- Drops;
+    - apple x9
+
+[Back to top](#)
+
+{img}
+
+#### Baked Potato Block
+- Destroy Time; 0.2
+- Explosion Resistance; 0
+- Breakonpush; true
+- Drops;
+    - baked potato x9
+
+[Back to top](#)
+
+{img}
+
+#### Banana Block
+- Destroy Time; 0.2
+- Explosion Resistance; 0
+- Breakonpush; true
+- Drops;
+    - banana x9
+
+[Back to top](#)
+
+{img}
+
+#### Beef Block
+- Destroy Time; 0.2
+- Explosion Resistance; 0
+- Breakonpush; true
+- Drops;
+    - beef x9
+
+[Back to top](#)
+
+{img}
+
+#### Carrot Block
+- Destroy Time; 0.2
+- Explosion Resistance; 0
+- Breakonpush; true
+- Drops;
+    - carrot x9
+
+[Back to top](#)
+
+{img}
+
+#### Chicken Block
+- Destroy Time; 0.2
+- Explosion Resistance; 0
+- Breakonpush; true
+- Drops;
+    - chicken x9
+
+[Back to top](#)
+
+{img}
+
+#### Cooked Beef Block
+- Destroy Time; 0.2
+- Explosion Resistance; 0
+- Breakonpush; true
+- Drops;
+    - cooked beef x9
+
+[Back to top](#)
+
+{img}
+
+#### Cooked Chicken Block
+- Destroy Time; 0.2
+- Explosion Resistance; 0
+- Breakonpush; true
+- Drops;
+    - cooked chicken x9
+
+[Back to top](#)
+
+{img}
+
+#### Cooked Mutton Block
+- Destroy Time; 0.2
+- Explosion Resistance; 0
+- Breakonpush; true
+- Drops;
+    - cooked mutton x9
+
+[Back to top](#)
+
+{img}
+
+#### Cooked Rabbit Block
+- Destroy Time; 0.2
+- Explosion Resistance; 0
+- Breakonpush; true
+- Drops;
+    - cooked rabbit x9
+
+[Back to top](#)
+
+{img}
+
+#### Cooked Squid Block
+- Destroy Time; 0.2
+- Explosion Resistance; 0
+- Breakonpush; true
+- Drops;
+    - cooked squid x9
+
+[Back to top](#)
+
+{img}
+
+#### Cookie Block
+- Destroy Time; 0.2
+- Explosion Resistance; 0
+- Breakonpush; true
+- Drops;
+    - cookie x9
+
+[Back to top](#)
+
+{img}
+
+#### Dark Chocolate Block
+- Destroy Time; 0.2
+- Explosion Resistance; 0
+- Breakonpush; true
+- Drops;
+    - dark chocolate x9
+
+[Back to top](#)
+
+{img}
+
+#### Golden Apple Block
+- Destroy Time; 0.2
+- Explosion Resistance; 0
+- Breakonpush; true
+- Drops;
+    - golden apple x9
+
+[Back to top](#)
+
+{img}
+
+#### Grape Block
+- Destroy Time; 0.2
+- Explosion Resistance; 0
+- Breakonpush; true
+- Drops;
+    - grape x9
+
+[Back to top](#)
+
+{img}
+
+#### Hops Block
+- Destroy Time; 0.2
+- Explosion Resistance; 0
+- Breakonpush; true
+- Drops;
+    - hops x9
+
+[Back to top](#)
+
+{img}
+
+#### Lemon Block
+- Destroy Time; 0.2
+- Explosion Resistance; 0
+- Breakonpush; true
+- Drops;
+    - lemon x9
+
+[Back to top](#)
+
+{img}
+
+#### Milk Chocolate Block
+- Destroy Time; 0.2
+- Explosion Resistance; 0
+- Breakonpush; true
+- Drops;
+    - milk chocolate x9
+
+[Back to top](#)
+
+{img}
+
+#### Mutton Block
+- Destroy Time; 0.2
+- Explosion Resistance; 0
+- Breakonpush; true
+- Drops;
+    - mutton x9
+
+[Back to top](#)
+
+{img}
+
+#### Olive Block
+- Destroy Time; 0.2
+- Explosion Resistance; 0
+- Breakonpush; true
+- Drops;
+    - olvie x9
+
+[Back to top](#)
+
+{img}
+
+#### Orange Block
+- Destroy Time; 0.2
+- Explosion Resistance; 0
+- Breakonpush; true
+- Drops;
+    - orange x9
+
+[Back to top](#)
+
+{img}
+
+#### Plum Block
+- Destroy Time; 0.2
+- Explosion Resistance; 0
+- Breakonpush; true
+- Drops;
+    - plum x9
+
+[Back to top](#)
+
+{img}
+
+#### Potato Block
+- Destroy Time; 0.2
+- Explosion Resistance; 0
+- Breakonpush; true
+- Drops;
+    - potato x9
+
+[Back to top](#)
+
+{img}
+
+#### Rabbit Block
+- Destroy Time; 0.2
+- Explosion Resistance; 0
+- Breakonpush; true
+- Drops;
+    - rabbit x9
+
+[Back to top](#)
+
+{img}
+
+#### Raspberry Block
+- Destroy Time; 0.2
+- Explosion Resistance; 0
+- Breakonpush; true
+- Drops;
+    - raspberry x9
+
+[Back to top](#)
+
+{img}
+
+#### Squid Block
+- Destroy Time; 0.2
+- Explosion Resistance; 0
+- Breakonpush; true
+- Drops;
+    - squid x9
+
+[Back to top](#)
+
+{img}
+
+#### Strawberry Block
+- Destroy Time; 0.2
+- Explosion Resistance; 0
+- Breakonpush; true
+- Drops;
+    - strawberry x9
+
+[Back to top](#)
+
+{img}
+
+#### Tomato Block
+- Destroy Time; 0.2
+- Explosion Resistance; 0
+- Breakonpush; true
+- Drops;
+    - tomato x9
+
+[Back to top](#)
+
+{img}
+
+#### White Chocolate Block
+- Destroy Time; 0.2
+- Explosion Resistance; 0
+- Breakonpush; true
+- Drops;
+    - white chocolate x9
+
+[Back to top](#)
+
+{img}
+
+#### Chocolate Cake Block
+- Destroy Time; 0.3
+- Explosion Resistance; 0
+- Breakonpush; true
+- BlockStates;
+    - slices: 0-6
+- Interact
+    - Removes one slice.
+- Drops;
+    - empty
+
+[Back to top](#)
+
+{img}
+
+#### Rainbow Cake Block
+- Destroy Time; 0.3
+- Explosion Resistance; 0
+- Breakonpush; true
+- BlockStates;
+    - slices: 0-6
+- Interact
+    - Removes one slice.
+- Drops;
+    - empty
+
+[Back to top](#)
+
+{img}
+
+#### Red White Blue Cake Block
+- Destroy Time; 0.3
+- Explosion Resistance; 0
+- Breakonpush; true
+- BlockStates;
+    - slices: 0-6
+- Interact
+    - Removes one slice.
+- Drops;
+    - empty
+
+[Back to top](#)
+
+{img}
+
+#### Stove
+- Destroy Time; ?
+- Explosion Resistance; ?
+- Drops;
+    - stove
 
 [Back to top](#)
