@@ -4,6 +4,8 @@
 - [Addon Edition](Editions#Addon%20Edition "open `addon_edition`")
 - [Datapack Edition](Editions#Datapack%20Edition "open `datapack_edition`")
 
+[Back to top](#)
+
 ### List of all items
 - [Americano](coffee "Click for more info")
 - [Bacon Egg Muffin](bacon_egg "Click for more info")
