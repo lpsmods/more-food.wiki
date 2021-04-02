@@ -11,3 +11,19 @@ Welcome to the LotsMoreFood-1.16.1 wiki! This article aims to show you how to us
 - [FAQ](FAQ "Open `FAQ`")
 
 [Back to top](#)
+## Supported Languages
+- English (All Editions)
+- LOLCAT (Forge Edition Only)
+- Japanese (Addon Edition Only)
+- Chinese (Addon Edition Only)
+
+## External links
+- [MoreFood on MCPEDL](https://mcpedl.com/lots-more-food-bedrock-addon) (Addon Edition)
+- [MoreFood on MCPECORE](https://mcpecore.com/m/Lots-More-Food) (Addon Edition)
+- [MoreFood on Curseforge](https://www.curseforge.com/minecraft/mc-mods/lots-more-food-forge) (Forge Edition)
+- [MoreFood on PMC](https://www.planetminecraft.com/mod/lots-more-food-forge/) (Forge Edition)
+- [MoreFood on Curseforge](https://www.curseforge.com/minecraft/customization/lots-more-food-datapack) (Datapack Edition)
+- [MoreFood on PMC](https://www.planetminecraft.com/data-pack/more-food-1-14-datapack/) (Datapack Edition)
+
+
+[Back to top](#)
