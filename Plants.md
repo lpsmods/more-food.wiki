@@ -8,6 +8,7 @@
 
 ### List of all plants
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/barley_seeds.png?raw=true" alt="barley_seeds" width="64" height="64"/>
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/barley.gif?raw=true" alt="barley_crop" width="64" height="64"/>
 
 #### **Barley Seeds**
 - Plant Type;
@@ -23,6 +24,7 @@
 [Back to top](#)
 
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/coffee_beans.png?raw=true" alt="coffee_beans" width="64" height="64"/>
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/coffee.gif?raw=true" alt="coffee_bush" width="64" height="64"/>
 
 #### **Coffee Beans**
 - Plant Type;
@@ -45,6 +47,7 @@
 [Back to top](#)
 
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/corn.png?raw=true" alt="corn" width="64" height="64"/>
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/corn.gif?raw=true" alt="corn_crop" width="64" height="64"/>
 
 #### **Corn**
 - Plant Type;
@@ -60,6 +63,7 @@
 [Back to top](#)
 
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/gherkin_seeds.png?raw=true" alt="gherkin_seeds" width="64" height="64"/>
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/gherkin.gif?raw=true" alt="gherkin_bush" width="64" height="64"/>
 
 #### **Gherkin Seeds**
 - Plant Type;
@@ -82,6 +86,7 @@
 [Back to top](#)
 
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/grape_seeds.png?raw=true" alt="grape_seeds" width="64" height="64"/>
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/grape.gif?raw=true" alt="grape_bush" width="64" height="64"/>
 
 #### **Grape Seeds**
 - Plant Type;
@@ -104,6 +109,7 @@
 [Back to top](#)
 
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/hops_seeds.png?raw=true" alt="hops_seeds" width="64" height="64"/>
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/hops.gif?raw=true" alt="hops_crop" width="64" height="64"/>
 
 #### **Hops Seeds**
 - Plant Type;
@@ -126,6 +132,7 @@
 [Back to top](#)
 
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/lettuce_seeds.png?raw=true" alt="lettuce_seeds" width="64" height="64"/>
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/lettuce.gif?raw=true" alt="lettuce_crop" width="64" height="64"/>
 
 #### **Lettuce Seeds**
 - Plant Type;
@@ -141,6 +148,7 @@
 [Back to top](#)
 
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/onion_seeds.png?raw=true" alt="onion_seeds" width="64" height="64"/>
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/onion.gif?raw=true" alt="onion_crop" width="64" height="64"/>
 
 #### **Onion Seeds**
 - Plant Type;
@@ -156,6 +164,7 @@
 [Back to top](#)
 
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/pepper_seeds.png?raw=true" alt="pepper_seeds" width="64" height="64"/>
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/pepper.gif?raw=true" alt="pepper_bush" width="64" height="64"/>
 
 #### **Pepper Seeds**
 - Plant Type;
@@ -178,6 +187,7 @@
 [Back to top](#)
 
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/raspberry_seeds.png?raw=true" alt="raspberry_seeds" width="64" height="64"/>
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/raspberry.gif?raw=true" alt="raspberry_bush" width="64" height="64"/>
 
 #### **Raspberry Seeds**
 - Plant Type;
@@ -200,6 +210,7 @@
 [Back to top](#)
 
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/rice_seeds.png?raw=true" alt="rice_seeds" width="64" height="64"/>
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/rice.gif?raw=true" alt="rice_crop" width="64" height="64"/>
 
 #### **Rice Seeds**
 - Plant Type;
@@ -215,6 +226,7 @@
 [Back to top](#)
 
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/strawberry_seeds.png?raw=true" alt="strawberry_seeds" width="64" height="64"/>
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/strawberry.gif?raw=true" alt="strawberry_bush" width="64" height="64"/>
 
 #### **Strawberry Seeds**
 - Plant Type;
@@ -237,6 +249,7 @@
 [Back to top](#)
 
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/tea_seeds.png?raw=true" alt="tea_seeds" width="64" height="64"/>
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/tea.gif?raw=true" alt="tea_bush" width="64" height="64"/>
 
 #### **Tea Seeds**
 - Plant Type;
@@ -259,6 +272,7 @@
 [Back to top](#)
 
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/tomato_seeds.png?raw=true" alt="tomato_seeds" width="64" height="64"/>
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/tomato.gif?raw=true" alt="tomato_bush" width="64" height="64"/>
 
 #### **Tomato Seeds**
 - Plant Type;
@@ -281,6 +295,7 @@
 [Back to top](#)
 
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/vanilla_seeds.png?raw=true" alt="vanilla_seeds" width="64" height="64"/>
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/vanilla.gif?raw=true" alt="vanilla_bush" width="64" height="64"/>
 
 #### **Vanilla Seeds**
 - Plant Type;
@@ -302,6 +317,7 @@
 
 [Back to top](#)
 
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/apple_sapling.png?raw=true" alt="apple_sapling" width="64" height="64"/>
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/apple_sapling.png?raw=true" alt="apple_sapling" width="64" height="64"/>
 
 #### **Apple Sapling**
@@ -320,6 +336,7 @@
 
 [Back to top](#)
 
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/banana_sapling.png?raw=true" alt="banana_sapling" width="64" height="64"/>
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/banana_sapling.png?raw=true" alt="banana_sapling" width="64" height="64"/>
 
 #### **Banana Sapling**
@@ -338,6 +355,7 @@
 
 [Back to top](#)
 
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/lemon_sapling.png?raw=true" alt="lemon_sapling" width="64" height="64"/>
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/lemon_sapling.png?raw=true" alt="lemon_sapling" width="64" height="64"/>
 
 #### **Lemon Sapling**
@@ -356,6 +374,7 @@
 
 [Back to top](#)
 
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/olive_sapling.png?raw=true" alt="olive_sapling" width="64" height="64"/>
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/olive_sapling.png?raw=true" alt="olive_sapling" width="64" height="64"/>
 
 #### **Olive Sapling**
@@ -374,6 +393,7 @@
 
 [Back to top](#)
 
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/orange_sapling.png?raw=true" alt="orange_sapling" width="64" height="64"/>
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/orange_sapling.png?raw=true" alt="orange_sapling" width="64" height="64"/>
 
 #### **Orange Sapling**
@@ -392,6 +412,7 @@
 
 [Back to top](#)
 
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/palm_sapling.png?raw=true" alt="palm_sapling" width="64" height="64"/>
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/palm_sapling.png?raw=true" alt="palm_sapling" width="64" height="64"/>
 
 #### **Palm Sapling**
@@ -410,6 +431,7 @@
 
 [Back to top](#)
 
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/plum_sapling.png?raw=true" alt="plum_sapling" width="64" height="64"/>
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/plum_sapling.png?raw=true" alt="plum_sapling" width="64" height="64"/>
 
 #### **Plum Sapling**
