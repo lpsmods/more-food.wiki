@@ -7,7 +7,8 @@
 [Back to top](#)
 
 ### List of all plants
-{img}
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/Lots%20More%20Food%20Addon/MoreFoodRP/textures/morefood/items/barley_seeds.png?raw=true" alt="barley_seeds" width="64" height="64"/>
+
 #### **Barley Seeds**
 - Plant Type;
     - crop
@@ -21,7 +22,8 @@
 
 [Back to top](#)
 
-{img}
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/Lots%20More%20Food%20Addon/MoreFoodRP/textures/morefood/items/coffee_beans.png?raw=true" alt="coffee_beans" width="64" height="64"/>
+
 #### **Coffee Beans**
 - Plant Type;
     - bush
@@ -42,7 +44,8 @@
 
 [Back to top](#)
 
-{img}
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/Lots%20More%20Food%20Addon/MoreFoodRP/textures/morefood/items/corn.png?raw=true" alt="corn" width="64" height="64"/>
+
 #### **Corn**
 - Plant Type;
     - crop
@@ -56,7 +59,8 @@
 
 [Back to top](#)
 
-{img}
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/Lots%20More%20Food%20Addon/MoreFoodRP/textures/morefood/items/gherkin_seeds.png?raw=true" alt="gherkin_seeds" width="64" height="64"/>
+
 #### **Gherkin Seeds**
 - Plant Type;
     - bush
@@ -77,7 +81,8 @@
 
 [Back to top](#)
 
-{img}
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/Lots%20More%20Food%20Addon/MoreFoodRP/textures/morefood/items/grape_seeds.png?raw=true" alt="grape_seeds" width="64" height="64"/>
+
 #### **Grape Seeds**
 - Plant Type;
     - bush
@@ -98,7 +103,8 @@
 
 [Back to top](#)
 
-{img}
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/Lots%20More%20Food%20Addon/MoreFoodRP/textures/morefood/items/hops_seeds.png?raw=true" alt="hops_seeds" width="64" height="64"/>
+
 #### **Hops Seeds**
 - Plant Type;
     - bush
@@ -119,7 +125,8 @@
 
 [Back to top](#)
 
-{img}
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/Lots%20More%20Food%20Addon/MoreFoodRP/textures/morefood/items/lettuce_seeds.png?raw=true" alt="lettuce_seeds" width="64" height="64"/>
+
 #### **Lettuce Seeds**
 - Plant Type;
     - crop
@@ -133,7 +140,8 @@
 
 [Back to top](#)
 
-{img}
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/Lots%20More%20Food%20Addon/MoreFoodRP/textures/morefood/items/onion_seeds.png?raw=true" alt="onion_seeds" width="64" height="64"/>
+
 #### **Onion Seeds**
 - Plant Type;
     - crop
@@ -147,7 +155,8 @@
 
 [Back to top](#)
 
-{img}
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/Lots%20More%20Food%20Addon/MoreFoodRP/textures/morefood/items/pepper_seeds.png?raw=true" alt="pepper_seeds" width="64" height="64"/>
+
 #### **Pepper Seeds**
 - Plant Type;
     - bush
@@ -168,7 +177,8 @@
 
 [Back to top](#)
 
-{img}
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/Lots%20More%20Food%20Addon/MoreFoodRP/textures/morefood/items/raspberry_seeds.png?raw=true" alt="raspberry_seeds" width="64" height="64"/>
+
 #### **Raspberry Seeds**
 - Plant Type;
     - bush
@@ -189,7 +199,8 @@
 
 [Back to top](#)
 
-{img}
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/Lots%20More%20Food%20Addon/MoreFoodRP/textures/morefood/items/rice_seeds.png?raw=true" alt="rice_seeds" width="64" height="64"/>
+
 #### **Rice Seeds**
 - Plant Type;
     - crop
@@ -203,7 +214,8 @@
 
 [Back to top](#)
 
-{img}
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/Lots%20More%20Food%20Addon/MoreFoodRP/textures/morefood/items/strawberry_seeds.png?raw=true" alt="strawberry_seeds" width="64" height="64"/>
+
 #### **Strawberry Seeds**
 - Plant Type;
     - bush
@@ -224,7 +236,8 @@
 
 [Back to top](#)
 
-{img}
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/Lots%20More%20Food%20Addon/MoreFoodRP/textures/morefood/items/tea_seeds.png?raw=true" alt="tea_seeds" width="64" height="64"/>
+
 #### **Tea Seeds**
 - Plant Type;
     - bush
@@ -245,7 +258,8 @@
 
 [Back to top](#)
 
-{img}
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/Lots%20More%20Food%20Addon/MoreFoodRP/textures/morefood/items/tomato_seeds.png?raw=true" alt="tomato_seeds" width="64" height="64"/>
+
 #### **Tomato Seeds**
 - Plant Type;
     - bush
@@ -266,7 +280,8 @@
 
 [Back to top](#)
 
-{img}
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/Lots%20More%20Food%20Addon/MoreFoodRP/textures/morefood/items/vanilla_seeds.png?raw=true" alt="vanilla_seeds" width="64" height="64"/>
+
 #### **Vanilla Seeds**
 - Plant Type;
     - bush
@@ -287,7 +302,8 @@
 
 [Back to top](#)
 
-{img}
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/Lots%20More%20Food%20Addon/MoreFoodRP/textures/morefood/blocks/apple_sapling.png?raw=true" alt="apple_sapling" width="64" height="64"/>
+
 #### **Apple Sapling**
 - Plant Type;
     - sapling
@@ -304,7 +320,8 @@
 
 [Back to top](#)
 
-{img}
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/Lots%20More%20Food%20Addon/MoreFoodRP/textures/morefood/blocks/banana_sapling.png?raw=true" alt="banana_sapling" width="64" height="64"/>
+
 #### **Banana Sapling**
 - Plant Type;
     - sapling
@@ -321,7 +338,8 @@
 
 [Back to top](#)
 
-{img}
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/Lots%20More%20Food%20Addon/MoreFoodRP/textures/morefood/blocks/lemon_sapling.png?raw=true" alt="lemon_sapling" width="64" height="64"/>
+
 #### **Lemon Sapling**
 - Plant Type;
     - sapling
@@ -338,7 +356,8 @@
 
 [Back to top](#)
 
-{img}
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/Lots%20More%20Food%20Addon/MoreFoodRP/textures/morefood/blocks/olive_sapling.png?raw=true" alt="olive_sapling" width="64" height="64"/>
+
 #### **Olive Sapling**
 - Plant Type;
     - sapling
@@ -355,7 +374,8 @@
 
 [Back to top](#)
 
-{img}
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/Lots%20More%20Food%20Addon/MoreFoodRP/textures/morefood/blocks/orange_sapling.png?raw=true" alt="orange_sapling" width="64" height="64"/>
+
 #### **Orange Sapling**
 - Plant Type;
     - sapling
@@ -372,7 +392,8 @@
 
 [Back to top](#)
 
-{img}
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/Lots%20More%20Food%20Addon/MoreFoodRP/textures/morefood/blocks/palm_sapling.png?raw=true" alt="palm_sapling" width="64" height="64"/>
+
 #### **Palm Sapling**
 - Plant Type;
     - sapling
@@ -389,7 +410,8 @@
 
 [Back to top](#)
 
-{img}
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/Lots%20More%20Food%20Addon/MoreFoodRP/textures/morefood/blocks/plum_sapling.png?raw=true" alt="plum_sapling" width="64" height="64"/>
+
 #### **Plum Sapling**
 - Plant Type;
     - sapling
