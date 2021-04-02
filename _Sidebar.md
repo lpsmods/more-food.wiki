@@ -1,8 +1,8 @@
 # Lot's More Food Wiki
 
 **Current developers**
-- [Legopitstop](https://legopitstop.weebly.com/media.html)
-- [Sircraftypants](https://twitter.com/CraftypantsSir)
+- [Legopitstop](https://legopitstop.weebly.com/media.html) (main dev)
+- [Sircraftypants](https://twitter.com/CraftypantsSir) (artest)
 
 **Version**
 - Addon Edition: `1.1.5`
