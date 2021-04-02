@@ -329,8 +329,8 @@
 
 [Back to top](#)
 
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/chocolate_cake.png?raw=true" alt="chocolate_cake" width="64" height="64"/>
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/chocolate_cake.gif?raw=true" alt="chocolate_cake" width="64" height="64"/>
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/chocolate_cake.png?raw=true" alt="chocolate_cake" width="128" height="128"/>
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/chocolate_cake.gif?raw=true" alt="chocolate_cake" width="128" height="128"/>
 
 #### Chocolate Cake Block
 - Destroy Time; 0.3
@@ -345,8 +345,8 @@
 
 [Back to top](#)
 
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/rainbow_cake.png?raw=true" alt="rainbow_cake" width="64" height="64"/>
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/rainbow_cake.gif?raw=true" alt="rainbow_cake" width="64" height="64"/>
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/rainbow_cake.png?raw=true" alt="rainbow_cake" width="128" height="128"/>
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/rainbow_cake.gif?raw=true" alt="rainbow_cake" width="128" height="128"/>
 
 #### Rainbow Cake Block
 - Destroy Time; 0.3
@@ -361,8 +361,8 @@
 
 [Back to top](#)
 
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/redwhiteblue_cake.png?raw=true" alt="redwhiteblue_cake" width="64" height="64"/>
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/redwhiteblue_cake.gif?raw=true" alt="redwhiteblue_cake" width="64" height="64"/>
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/redwhiteblue_cake.png?raw=true" alt="redwhiteblue_cake" width="128" height="128"/>
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/redwhiteblue_cake.gif?raw=true" alt="redwhiteblue_cake" width="128" height="128"/>
 
 #### Red White Blue Cake Block
 - Destroy Time; 0.3
