@@ -4,7 +4,7 @@
 - [Datapack Edition](#Datapack%20Edition "Jump to `Datapack Edition` section")
 
 ## Forge Edition
-### v1.2.0 **(Current)**
+### v1.2.0
 - Recipes!!! all recipes are added!!
 - Sub Wrapper Item for sub recipes
 - Temp coconut item for recipes
@@ -16,7 +16,7 @@
 [Back to top](#)
 
 ## Addon Edition
-### V1.1.5 **(Current)**
+### V1.1.5
 - Added pepper bush textures
 - Fixed MF010 - rice when fully grown they won't drop any items​
 - Added creative hunger item, (creative only item)
@@ -29,7 +29,7 @@
 [Back to top](#)
 
 ## Datapack Edition
-### V3.1 **(Current)**
+### V3.1
 - lang.json has been moved to morefood asset folder.
 - Alcohol bottles now have a percentage Lore.
 - Added alcohol lore option to config.
