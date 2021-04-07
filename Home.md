@@ -11,6 +11,7 @@ Lot's More Food (or More Food Addon in Bedrock Edition) is a mod by [Legopitstop
 - [Plants](Plants "Open `plants`")
 - [World Generation](World%20Generation "Open `world_generation`")
 - [Other](Other "Open `other`")
+- [Changelogs](Changelogs "Open `Changelogs`")
 - [FAQ](FAQ "Open `FAQ`")
 
 [Back to top](#)
