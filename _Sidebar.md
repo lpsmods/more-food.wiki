@@ -5,14 +5,14 @@
 - [Sircraftypants](https://twitter.com/CraftypantsSir) (artest)
 
 **Version**
-- Addon Edition: `1.1.5`
-- Forge Edition: `1.2.0`
-- Datapack Edition: `3.1`
+- Addon Edition: [`1.1.5`](https://github.com/legopitstop/Lots-More-Food-Mods/wiki/Changelogs#addon-edition)
+- Forge Edition: [`1.2.0`](https://github.com/legopitstop/Lots-More-Food-Mods/wiki/Changelogs#forge-edition)
+- Datapack Edition: [`3.1`](https://github.com/legopitstop/Lots-More-Food-Mods/wiki/Changelogs#datapack-edition)
 
 **Supported MC Version**
-- Addon Edition: `1.16.200`
-- Forge Edition: `1.16.4`
-- Datapack Edition: `1.16.5`
+- Addon Edition: [`1.16.200`](https://minecraft.fandom.com/wiki/Bedrock_Edition_1.16.200)
+- Forge Edition: [`1.16.4`](http://files.minecraftforge.net/maven/net/minecraftforge/forge/index_1.16.5.html)
+- Datapack Edition: [`1.16.5`](https://minecraft.fandom.com/wiki/Java_Edition_1.16.5)
 
 **Mod ID**
 - `morefood`
