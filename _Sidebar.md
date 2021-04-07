@@ -1,4 +1,4 @@
-# Lot's More Food Wiki
+# [Lot's More Food Wiki](https://github.com/legopitstop/Lots-More-Food-Mods/wiki "Go to `Home` page")
 
 **Current developers**
 - [Legopitstop](https://legopitstop.weebly.com/media.html) (main dev)
