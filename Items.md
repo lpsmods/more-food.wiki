@@ -3,246 +3,246 @@
 This page is planned to be reformatted in the future.
 
 ### Supported Editions
-- [Forge Edition](Editions#Forge%20Edition "open `forge_edition`")
-- [Addon Edition](Editions#Addon%20Edition "open `addon_edition`")
-- [Datapack Edition](Editions#Datapack%20Edition "open `datapack_edition`")
+- Forge Edition](Editions#Forge%20Edition "open `forge_edition`")
+- Addon Edition](Editions#Addon%20Edition "open `addon_edition`")
+- Datapack Edition](Editions#Datapack%20Edition "open `datapack_edition`")
 
 [Back to top](#)
 
 ### List of all Food Items
-- [Americano](coffee "Click for more info")
-- [Bacon Egg Muffin](bacon_egg "Click for more info")
-- [Bacon Egg Sandwich](bacon_egg "Click for more info")
-- [Beef Sub](sub "Click for more info")
-- [Beer](beer "Click for more info")
-- [Blue Cupcake](cupcake "Click for more info")
-- [Bread Loaf](bread "Click for more info")
-- [Breakfast Sub](sub "Click for more info")
-- [Burger Bun](bread "Click for more info")
-- [Burrito](burrito "Click for more info")
-- [Butter](butter "Click for more info")
-- [Cappuccino](coffee "Click for more info")
-- [Cereal](cereal "Click for more info")
-- [Cheese Toastie](cheese_toastie "Click for more info")
-- [Cheese Wedge](cheese_wedge "Click for more info")
-- [Chicken Fajita](fajita "Click for more info")
-- [Chicken Nugget](nugget "Click for more info")
-- [Chicken Select](select "Click for more info")
-- [Chicken Sub](sub "Click for more info")
-- [Cider](cider "Click for more info")
-- [Coconut Meat](coconut_meat "Click for more info")
-- [Coconut Milk](coconut_meat "Click for more info")
-- [Cornflour](flour "Click for more info")
-- [Cream Carton](cream_carton "Click for more info")
-- [Creative Hunger](creative_hunger "Click for more info") (creative only)
-- [Custard](custard "Click for more info")
-- [Cut Bread](bread "Click for more info")
-- [Cut Fries](cut_fries "Click for more info")
-- [Dark Chocolate](chocolate_bar "Click for more info")
-- [Donut Chocolate](donut "Click for more info")
-- [Donut Coffee](donut "Click for more info")
-- [Donut Iced](donut "Click for more info")
-- [Donut Pinkice](donut "Click for more info")
-- [Donut Plain](donut "Click for more info")
-- [Donut Strawberry](donut "Click for more info")
-- [Donut Toffee](donut "Click for more info")
-- [Dough](bread "Click for more info")
-- [Flour](flour "Click for more info")
-- [Fries](fries "Click for more info")
-- [Fungusstew](stew "Click for more info")
-- [Hamburger](hamburger "Click for more info")
-- [Hot Cocoa](coffee "Click for more info")
-- [Hot Coffee](coffee "Click for more info")
-- [Hot Tea](coffee "Click for more info")
-- [Hotdog](hotdog "Click for more info")
-- [Hotdog Bun](bread "Click for more info")
-- [Ice Bowl](icecream "Click for more info")
-- [Icecream Banana](icecream "Click for more info")
-- [Icecream Chocolate](icecream "Click for more info")
-- [Icecream Cone](icecream "Click for more info")
-- [Icecream Strawberry](icecream "Click for more info")
-- [Icecream Toffee](icecream "Click for more info")
-- [Icecream Vanilla](icecream "Click for more info")
-- [Icecrush Apple](icecrush "Click for more info")
-- [Icecrush Apple Raspberry](icecrush "Click for more info")
-- [Icecrush Berry](icecrush "Click for more info")
-- [Icecrush Grape](icecrush "Click for more info")
-- [Icecrush Lemon](icecrush "Click for more info")
-- [Icecrush Melon](icecrush "Click for more info")
-- [Icecrush Mixed Fruit](icecrush "Click for more info")
-- [Icecrush Strawberry](icecrush "Click for more info")
-- [Jam](jam "Click for more info")
-- [Jelly Sandwich](jelly_sandwich "Click for more info")
-- [Juice Apple](juice "Click for more info")
-- [Juice Berry](juice "Click for more info")
-- [Juice Grape](juice "Click for more info")
-- [Juice Lemon](juice "Click for more info")
-- [Juice Melon](juice "Click for more info")
-- [Juice Mixed Fruit](juice "Click for more info")
-- [Juice Orange](juice "Click for more info")
-- [Juice Strawberry](juice "Click for more info")
-- [Juice Tomato](juice "Click for more info")
-- [Kebab](kebab "Click for more info")
-- [Ketchup](tomato_ketchup "Click for more info")
-- [Macchiato](coffee "Click for more info")
-- [Milk Carton](carton "Click for more info")
-- [Milk Chocolate](chocolate_bar "Click for more info")
-- [Milkshake Banana](milkshake "Click for more info")
-- [Milkshake Shocolate](milkshake "Click for more info")
-- [Milkshake Strawberry](milkshake "Click for more info")
-- [Mocha](coffee "Click for more info")
-- [Muffin Bun](bread "Click for more info")
-- [Nether Cookie](nether_cookie "Click for more info")
-- [Netherite Apple](netherite_apple "Click for more info")
-- [Netherwart Chicken Soup](netherwart_soup "Click for more info")
-- [Netherwart Mushroom Soup](netherwart_soup "Click for more info")
-- [Noodles](noodles "Click for more info")
-- [Oil](oil "Click for more info")
-- [Onigiri](sushi "Click for more info")
-- [Orange Jelly](jelly "Click for more info")
-- [Pancakes](pancakes "Click for more info")
-- [Pasta](pasta "Click for more info")
-- [Pickles](pickles "Click for more info")
-- [Pieapple](pie "Click for more info")
-- [Pie Apple Raspberry](pie "Click for more info")
-- [Pie Base](pie "Click for more info")
-- [Pie Berry](pie "Click for more info")
-- [Pie Cheese](pie "Click for more info")
-- [Pie Chicken](pie "Click for more info")
-- [Pie Chocolate](pie "Click for more info")
-- [Pie Lemon](pie "Click for more info")
-- [Pie Plum](pie "Click for more info")
-- [Pie Pork](pie "Click for more info")
-- [Pie Steak](pie "Click for more info")
-- [Pie Strawberry](pie "Click for more info")
-- [Pie Toffee](pie "Click for more info")
-- [Pink Cupcake](cupcake "Click for more info")
-- [Pitta Bread](bread "Click for more info")
-- [Pizza](pizza "Click for more info")
-- [Pizza Base](bread "Click for more info")
-- [Pizza Slice](pizza "Click for more info")
-- [Popcorn](popcorn "Click for more info")
-- [Popcorn Bucket](popcorn "Click for more info")
-- [Ramen Noodles](ramen "Click for more info")
-- [Red Wine](wine "Click for more info")
-- [Rice Pudding](pudding "Click for more info")
-- [Rotten Porkchop](rotten "Click for more info")
-- [Round Cheese](round_cheese "Click for more info")
-- [Salt](salt "Click for more info")
-- [Sashimi](sushi "Click for more info")
-- [Sausage Egg Muffin](sausage_egg "Click for more info")
-- [Sasusage Egg Sandwich](sausage_egg "Click for more info")
-- [Shroomlight Slices](shroomlight_slices "Click for more info")
-- [Smoothie Banana](smoothie "Click for more info")
-- [Smoothie Berry](smoothie "Click for more info")
-- [Smoothie Grape](smoothie "Click for more info")
-- [Smoothie Mixed Fruit](smoothie "Click for more info")
-- [Smoothie Raspberry](smoothie "Click for more info")
-- [Smoothie Strawberry](smoothie "Click for more info")
-- [Soda Apple](soda "Click for more info")
-- [Soda Berry](soda "Click for more info")
-- [Soda Grape](soda "Click for more info")
-- [Soda Lemon](soda "Click for more info")
-- [Soda Orange](soda "Click for more info")
-- [Soda Strawberry](soda "Click for more info")
-- [Spaghetti](spaghetti "Click for more info")
-- [Sparkling Water Bottle](sparkling_water "Click for more info")
-- [Strawberry Jelly](jelly "Click for more info")
-- [Subbun](bread "Click for more info")
-- [Sushi](sushi "Click for more info")
-- [Taco](taco "Click for more info")
-- [Toast](toast "Click for more info")
-- [Toffee Latte](coffee "Click for more info")
-- [Tomato Puree](tomato "Click for more info")
-- [Tortilla](bread "Click for more info")
-- [Turkish Delight](turkish_delight "Click for more info")
-- [Vanilla Extract](vanilla "Click for more info")
-- [Vanilla Latte](coffee "Click for more info")
-- [Veganburger](burger "Click for more info")
-- [Waffle](waffle "Click for more info")
-- [Wart Pie](pie "Click for more info")
-- [Wedges Pot](wedges "Click for more info")
-- [White Chocolate](chocolate_bar "Click for more info")
-- [White Wine](wine "Click for more info")
-- [Teast](yeast "Click for more info")
-- [Cooked Bacon](bacon "Click for more info")
-- [Cooked Batmeat](bat_meat "Click for more info")
-- [Cooked Chicken Nugget](nugget "Click for more info")
-- [Cooked Hamburger Patty](burger_patty "Click for more info")
-- [Cooked Hoglin Meat](hoglin_meat "Click for more info")
-- [Cooked Hotdog Sausage](hotdog_sausage "Click for more info")
-- [Cooked Sausage](sausage "Click for more info")
-- [Cooked Veganburger Patty](burger_patty "Click for more info")
-- [Cooked Wedges](wedges "Click for more info")
-- [Fried Egg](fried_egg "Click for more info")
-- [Fried Squid](squid "Click for more info")
-- [Raw Bacon](bacon "Click for more info")
-- [Raw Hamburger Patty](burger_patty "Click for more info")
-- [Raw Hotdog Sausage](hotdog_sausage "Click for more info")
-- [Raw Sausage](sausage "Click for more info")
-- [Raw Veganburger Patty](burger_patty "Click for more info")
-- [Raw Wedges](wedges "Click for more info")
-- [Raw Squid](squid "Click for more info")
-- [Raw Batmeat](bat_meat "Click for more info")
-- [Raw Hoglin Meat](hoglin_meat "Click for more info")
-- [Banana](banana "Click for more info")
-- [Corn on Cob](corn "Click for more info")
-- [Dark Chocolate Covered Apple](chocolate_covered_apple "Click for more info")
-- [Gherkin](gherkin "Click for more info")
-- [Grape](grape "Click for more info")
-- [Hops](hops "Click for more info")
-- [Lemon](lemon "Click for more info")
-- [Lettuce](lettuce "Click for more info")
-- [Milk Chocolate Covered Apple](chocolate_covered_apple "Click for more info")
-- [Olives](olives "Click for more info")
-- [Onion](onion "Click for more info")
-- [Orange](orange "Click for more info")
-- [Pepper](pepper "Click for more info")
-- [Plum](plum "Click for more info")
-- [Raspberry](raspberry "Click for more info")
-- [Rice](rice "Click for more info")
-- [Strawberry](strawberry "Click for more info")
-- [Rea Leaves](tea_leaves "Click for more info")
-- [Tomato](tomato "Click for more info")
-- [Vanilla Pod](vanilla "Click for more info")
-- [White Chocolate Covered Apple](chocolate_covered_apple "Click for more info")
+- Americano
+- Bacon Egg Muffin
+- Bacon Egg Sandwich
+- Beef Sub
+- Beer
+- Blue Cupcake
+- Bread Loaf
+- Breakfast Sub
+- Burger Bun
+- Burrito
+- Butter
+- Cappuccino
+- Cereal
+- Cheese Toastie
+- Cheese Wedge
+- Chicken Fajita
+- Chicken Nugget
+- Chicken Select
+- Chicken Sub
+- Cider
+- Coconut Meat
+- Coconut Milk
+- Cornflour
+- Cream Carton
+- Creative Hunger
+- Custard
+- Cut Bread
+- Cut Fries
+- Dark Chocolate
+- Donut Chocolate
+- Donut Coffee
+- Donut Iced
+- Donut Pinkice
+- Donut Plain
+- Donut Strawberry
+- Donut Toffee
+- Dough
+- Flour
+- Fries
+- Fungusstew
+- Hamburger
+- Hot Cocoa
+- Hot Coffee
+- Hot Tea
+- Hotdog
+- Hotdog Bun
+- Ice Bowl
+- Icecream Banana
+- Icecream Chocolate
+- Icecream Cone
+- Icecream Strawberry
+- Icecream Toffee
+- Icecream Vanilla
+- Icecrush Apple
+- Icecrush Apple Raspberry
+- Icecrush Berry
+- Icecrush Grape
+- Icecrush Lemon
+- Icecrush Melon
+- Icecrush Mixed Fruit
+- Icecrush Strawberry
+- Jam
+- Jelly Sandwich
+- Juice Apple
+- Juice Berry
+- Juice Grape
+- Juice Lemon
+- Juice Melon
+- Juice Mixed Fruit
+- Juice Orange
+- Juice Strawberry
+- Juice Tomato
+- Kebab
+- Ketchup
+- Macchiato
+- Milk Carton
+- Milk Chocolate
+- Milkshake Banana
+- Milkshake Shocolate
+- Milkshake Strawberry
+- Mocha
+- Muffin Bun
+- Nether Cookie
+- Netherite Apple
+- Netherwart Chicken Soup
+- Netherwart Mushroom Soup
+- Noodles
+- Oil
+- Onigiri
+- Orange Jelly
+- Pancakes
+- Pasta
+- Pickles
+- Pieapple
+- Pie Apple Raspberry
+- Pie Base
+- Pie Berry
+- Pie Cheese
+- Pie Chicken
+- Pie Chocolate
+- Pie Lemon
+- Pie Plum
+- Pie Pork
+- Pie Steak
+- Pie Strawberry
+- Pie Toffee
+- Pink Cupcake
+- Pitta Bread
+- Pizza
+- Pizza Base
+- Pizza Slice
+- Popcorn
+- Popcorn Bucket
+- Ramen Noodles
+- Red Wine
+- Rice Pudding
+- Rotten Porkchop
+- Round Cheese
+- Salt
+- Sashimi
+- Sausage Egg Muffin
+- Sasusage Egg Sandwich
+- Shroomlight Slices
+- Smoothie Banana
+- Smoothie Berry
+- Smoothie Grape
+- Smoothie Mixed Fruit
+- Smoothie Raspberry
+- Smoothie Strawberry
+- Soda Apple
+- Soda Berry
+- Soda Grape
+- Soda Lemon
+- Soda Orange
+- Soda Strawberry
+- Spaghetti
+- Sparkling Water Bottle
+- Strawberry Jelly
+- Subbun
+- Sushi
+- Taco
+- Toast
+- Toffee Latte
+- Tomato Puree
+- Tortilla
+- Turkish Delight
+- Vanilla Extract
+- Vanilla Latte
+- Veganburger
+- Waffle
+- Wart Pie
+- Wedges Pot
+- White Chocolae
+- White Wine
+- Teast
+- Cooked Bacon
+- Cooked Batmeat
+- Cooked Chicken Nugget
+- Cooked Hamburger Patty
+- Cooked Hoglin Meat
+- Cooked Hotdog Sausage
+- Cooked Sausage
+- Cooked Veganburger Patty
+- Cooked Wedges
+- Fried Egg
+- Fried Squid
+- Raw Bacon
+- Raw Hamburger Patty
+- Raw Hotdog Sausage
+- Raw Sausage
+- Raw Veganburger Patty
+- Raw Wedges
+- Raw Squid
+- Raw Batmeat
+- Raw Hoglin Meat
+- Banana
+- Corn on Cob
+- Dark Chocolate Covered Apple
+- Gherkin
+- Grape
+- Hops
+- Lemon
+- Lettuce
+- Milk Chocolate Covered Apple
+- Olives
+- Onion
+- Orange
+- Pepper
+- Plum
+- Raspberry
+- Rice
+- Strawberry
+- Rea Leaves
+- Tomato
+- Vanilla Pod
+- White Chocolate Covered Apple
 
 [Back to top](#)
 ### List of all Ingredient Items
-- [Beerglass](Cup "Click for more info")
-- [Beverage Cup](Cup "Click for more info")
-- [Bottle](Bottle "Click for more info")
-- [Bottled Beer](Bottled "Click for more info")
-- [Bottled Cider](Bottled "Click for more info")
-- [Bottled Red Wine](Bottled "Click for more info")
-- [Bottled White Wine](Bottled "Click for more info")
-- [Carton](Carton "Click for more info")
-- [Cheese Bucket](Cheese%20Bucket "Click for more info")
-- [Chicken Select Box](Select%20Box "Click for more info")
-- [Chocolate Cake](Cake "Click for more info")
-- [Empty Icecrush Glass](Cup "Click for more info")
-- [Empty Popcorn Bucket](Cup "Click for more info")
-- [Empty Tumbler Glass](Cup "Click for more info")
-- [Empty Wedges Pot](Wedges "Click for more info")
-- [Fry Wrapping](Fry%20Wrapping "Click for more info")
-- [Gelatin Powder](Gelatin%20Powder "Click for more info")
-- [Hotbeverage Cup](Cup "Click for more info")
-- [Icing](Icing "Click for more info")
-- [Jar](Jar "Click for more info")
-- [Rainbow Cake](Cake "Click for more info")
-- [Red White Blue Cake](Cake "Click for more info")
-- [Soda Can Empty](Soda%20Can "Click for more info")
-- [Sparkling Water Bucket](Sparkling%20Water "Click for more info")
-- [Starch](Starch "Click for more info")
-- [Sub Wrapping](Sub%20Wrapping "Click for more info")
-- [Wine Glass](Cup "Click for more info")
-- [Wooden Knife](Knife "Click for more info")
-- [Stone Knife](Knife "Click for more info")
-- [Iron Knife](Knife "Click for more info")
-- [Gold Knife](Knife "Click for more info")
-- [Diamond Knife](Knife "Click for more info")
-- [Emerald Knife](Knife "Click for more info")
-- [Copper Knife](Knife "Click for more info")
-- [Wooden Spoon](Spoon "Click for more info")
+- Beerglass
+- Beverage Cup
+- Bottle
+- Bottled Beer
+- Bottled Cider
+- Bottled Red Wine
+- Bottled White Wine
+- Carton
+- Cheese Bucket
+- Chicken Select Box
+- Chocolate Cake
+- Empty Icecrush Glass
+- Empty Popcorn Bucket
+- Empty Tumbler Glass
+- Empty Wedges Pot
+- Fry Wrapping
+- Gelatin Powder
+- Hotbeverage Cup
+- Icing
+- Jar
+- Rainbow Cake
+- Red White Blue Cake
+- Soda Can Empty
+- Sparkling Water Bucket
+- Starch
+- Sub Wrapping
+- Wine Glass
+- Wooden Knife
+- Stone Knife
+- Iron Knife
+- Gold Knife
+- Diamond Knife
+- Emerald Knife
+- Copper Knife
+- Wooden Spoon
 
 [Back to top](#)
