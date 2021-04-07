@@ -11,7 +11,7 @@
 
 **Supported MC Version**
 - Addon Edition: [`1.16.200`](https://minecraft.fandom.com/wiki/Bedrock_Edition_1.16.200)
-- Forge Edition: [`1.16.4`](http://files.minecraftforge.net/maven/net/minecraftforge/forge/index_1.16.5.html)
+- Forge Edition: [`1.16.4`](http://files.minecraftforge.net/maven/net/minecraftforge/forge/index_1.16.4.html)
 - Datapack Edition: [`1.16.5`](https://minecraft.fandom.com/wiki/Java_Edition_1.16.5)
 
 **Mod ID**
