@@ -3,7 +3,7 @@ Current developers
 - [Sircraftypants](#Sir_Craftypants%20(Legacy%20Artest))
 ***
 ![avatar_legopitstop.png](https://raw.githubusercontent.com/legopitstop/Lots-More-Food-Mods/main/.github/ASSETS/wiki/avatar_legopitstop.png)
-## Legopitstop (Main)
+## Legopitstop *(Main)*
 ### About
 Legopitstop is the original creator of `Lot's More Food` and is the main guy in charge and does all of the coding. (So if you find a bug complain to him.)
 ### Media
@@ -17,7 +17,7 @@ Legopitstop is the original creator of `Lot's More Food` and is the main guy in 
 ***
 ![avatar_sir_craftypants.png](https://raw.githubusercontent.com/legopitstop/Lots-More-Food-Mods/main/.github/ASSETS/wiki/avatar_sir_craftypants.png)
 
-## Sir_Craftypants (Legacy Artest)
+## Sir_Craftypants *(Legacy Artest)*
 ### About
 Sir_craftypants is the original texture artest for `Lot's More Food` and without him the mod would be were it is today, But later retired to work on his Minecraft Server [SCP World Server](https://www.youtube.com/watch?v=lGIxbhxX_JY&t=122s).
 ### Media
