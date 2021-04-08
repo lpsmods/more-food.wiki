@@ -19,7 +19,7 @@ Legopitstop is the original creator of `Lot's More Food` and is the main guy in 
 
 ## Sir_Craftypants *(Legacy Artest)*
 ### About
-Sir_craftypants is the original texture artest for `Lot's More Food` and without him the mod would be were it is today, But later retired to work on his Minecraft Server [SCP World Server](https://www.youtube.com/watch?v=lGIxbhxX_JY&t=122s).
+Sir_craftypants is the original texture artest for `Lot's More Food` and without him the mod wouldn't be were it is today, But later retired to work on his Minecraft Server [SCP World Server](https://www.youtube.com/watch?v=lGIxbhxX_JY&t=122s).
 ### Media
 - [Twitter](https://twitter.com/CraftypantsSir "sir_craftypants on Twitter")
 - [YouTube](https://www.youtube.com/channel/UC61OoI5Op1KC3Mo4pZtN9eA "sir_craftypants on YouTube")
