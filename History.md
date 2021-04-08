@@ -1,5 +1,7 @@
 # The History of Lot's More Food
 
+Written By: Legopitstop
+
 ## The Beginning
 The History of lots more food. The more food mod didn't have tons of foods in the start. The first version only had 16 foods, but that was going to change in the upcoming years. The first version of the mod was released to the public on April 11th, 2019 on [Planet Minecraft](https://www.planetminecraft.com/). 
 	
