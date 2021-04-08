@@ -20,3 +20,7 @@
 **Mod UUID**
 - Resource Pack: [`4e098d16-f6b4-11e9-802a-5aa538984bd8`](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/Lots%20More%20Food%20Addon/MoreFoodRP/manifest.json)
 - Behavior Pack: [`ee649bcf-256c-4013-9068-6a802b89d756`](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/Lots%20More%20Food%20Addon/MoreFoodBP/manifest.json)
+
+**License**
+
+[Legopitstop's Common License](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/LICENSE.md)
