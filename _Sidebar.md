@@ -1,8 +1,8 @@
 # [Lot's More Food Wiki](https://github.com/legopitstop/Lots-More-Food-Mods/wiki "Go to `Home` page")
 
 **Current developers**
-- [Legopitstop](https://legopitstop.weebly.com/media.html) (main dev)
-- [Sircraftypants](https://twitter.com/CraftypantsSir) (artest)
+- [Legopitstop](Meet%20The%20Team#legopitstop-main) (main dev)
+- [Sircraftypants](Meet%20The%20Team#sir_craftypants-legacy-artest) (artest)
 
 **Version**
 - Addon Edition: [`1.1.5`](https://github.com/legopitstop/Lots-More-Food-Mods/wiki/Changelogs#addon-edition)
