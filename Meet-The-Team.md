@@ -1,6 +1,6 @@
 Current developers
-- [Legopitstop](#Legopitstop%20(Main))
-- [Sircraftypants](#Sir_Craftypants%20(Legacy%20Artest))
+- [Legopitstop](#legopitstop-main)
+- [Sircraftypants](#sir_craftypants-legacy-artest)
 ***
 ![avatar_legopitstop.png](https://raw.githubusercontent.com/legopitstop/Lots-More-Food-Mods/main/.github/ASSETS/wiki/avatar_legopitstop.png)
 ## Legopitstop *(Main)*
