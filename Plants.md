@@ -1,452 +1,442 @@
 ## Lot's More Food Plants
 ### Supported Editions
-- [Forge Edition](Editions#Forge%20Edition "open `forge_edition`")
+- [Forge Edition](Editions#Forge%20Edition "open `forge_edition`") (not obtainable yet in survival)
 - [Addon Edition](Editions#Addon%20Edition "open `addon_edition`")
 - [Datapack Edition](Editions#Datapack%20Edition "open `datapack_edition`")
 
 [Back to top](#)
 
 ### List of all plants
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/barley_seeds.png?raw=true" alt="barley_seeds" width="128" height="128"/>
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/barley.gif?raw=true" alt="barley_crop" width="128" height="128"/>
 
-#### **Barley Seeds**
-- Plant Type;
-    - crop
-- Can be placed on; 
+#### Barley Seeds
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/barley_seeds.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/barley_seeds.png "morefood:barley_seeds")
+[![missing.gif](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/barley_crop.gif?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/barley_crop.gif "morefood:barley_crop")
+
+- Plant Type: [Crop](https://minecraft.fandom.com/wiki/Crops)
+- Obtainable: [World Generation](World%20Generation#Barley)
+- Can be placed on:
     - farmland
-- Drops; 
+- Drops:
     - Barley Seeds
     - (stage7) Barley Seeds
-- BlockStates;
-    - stage: 0-7
+- BlockStates: stage: 0-7
 
 [Back to top](#)
+***
 
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/coffee_beans.png?raw=true" alt="coffee_beans" width="128" height="128"/>
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/coffee.gif?raw=true" alt="coffee_bush" width="128" height="128"/>
+#### Corn
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/corn.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/corn.png "morefood:corn")
+[![missing.gif](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/corn_crop.gif?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/corn_crop.gif "morefood:corn_crop")
 
-#### **Coffee Beans**
-- Plant Type;
-    - bush
-- Can be placed on; 
-    - Grass Block
-    - Dirt
-    - Podzol
-- Drops; 
-    - (stage0) empty
-    - (stage1-3) Coffee Beans
-    - (stage2) Coffee Beans x1-2
-    - (stage3) Coffee Beans x2-3
-- Interact;
-    - (stage2) Coffee Beans x1-2
-    - (stage3) Coffee Beans x2-3
-- BlockStates;
-    - stage: 0-3
-
-[Back to top](#)
-
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/corn.png?raw=true" alt="corn" width="128" height="128"/>
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/corn.gif?raw=true" alt="corn_crop" width="128" height="128"/>
-
-#### **Corn**
-- Plant Type;
-    - crop
-- Can be placed on; 
+- Plant Type: [Crop](https://minecraft.fandom.com/wiki/Crops)
+- Obtainable: [World Generation](World%20Generation#Corn)
+- Can be placed on:
     - farmland
-- Drops; 
+- Drops:
     - Corn
     - (stage7) Corn on Cob
-- BlockStates;
-    - stage: 0-7
+- BlockStates: stage: 0-7
 
 [Back to top](#)
+***
 
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/gherkin_seeds.png?raw=true" alt="gherkin_seeds" width="128" height="128"/>
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/gherkin.gif?raw=true" alt="gherkin_bush" width="128" height="128"/>
+#### Hops Seeds
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/hops_seeds.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/hops_seeds.png "morefood:hops_seeds")
+[![missing.gif](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/hops_bush.gif?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/hops_bush.gif "morefood:hops_bush")
 
-#### **Gherkin Seeds**
-- Plant Type;
-    - bush
-- Can be placed on; 
+- Plant Type: [Bush](https://minecraft.fandom.com/wiki/Bush)
+- Obtainable: [World Generation](World%20Generation#Hops)
+- Can be placed on:
     - Grass Block
     - Dirt
     - Podzol
-- Drops; 
-    - (stage0) empty
-    - (stage1-3) Gherkin Seeds
-    - (stage2) Gherkin x1-2
-    - (stage3) Gherkin x2-3
-- Interact;
-    - (stage2) Gherkin x1-2
-    - (stage3) Gherkin x2-3
-- BlockStates;
-    - stage: 0-3
-
-[Back to top](#)
-
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/grape_seeds.png?raw=true" alt="grape_seeds" width="128" height="128"/>
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/grape.gif?raw=true" alt="grape_bush" width="128" height="128"/>
-
-#### **Grape Seeds**
-- Plant Type;
-    - bush
-- Can be placed on; 
-    - Grass Block
-    - Dirt
-    - Podzol
-- Drops; 
-    - (stage0) empty
-    - (stage1-3) Grape Seeds
-    - (stage2) Grape x1-2
-    - (stage3) Grape x2-3
-- Interact;
-    - (stage2) Grape x1-2
-    - (stage3) Grape x2-3
-- BlockStates;
-    - stage: 0-3
-
-[Back to top](#)
-
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/hops_seeds.png?raw=true" alt="hops_seeds" width="128" height="128"/>
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/hops.gif?raw=true" alt="hops_crop" width="128" height="128"/>
-
-#### **Hops Seeds**
-- Plant Type;
-    - bush
-- Can be placed on; 
-    - Grass Block
-    - Dirt
-    - Podzol
-- Drops; 
+- Drops:
     - (stage0) empty
     - (stage1-3) Hops Seeds
     - (stage2) Hops x1-2
     - (stage3) Hops x2-3
-- Interact;
-    - (stage2) Hops x1-2
+- Interact: (stage2) Hops x1-2
     - (stage3) Hops x2-3
-- BlockStates;
-    - stage: 0-3
+- BlockStates: stage: 0-3
 
 [Back to top](#)
+***
 
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/lettuce_seeds.png?raw=true" alt="lettuce_seeds" width="128" height="128"/>
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/lettuce.gif?raw=true" alt="lettuce_crop" width="128" height="128"/>
+#### Lettuce Seeds
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/lettuce_seeds.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/lettuce_seeds.png "morefood:lettuce_seeds")
+[![missing.gif](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/lettuce_crop.gif?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/lettuce_crop.gif "morefood:lettuce_crop")
 
-#### **Lettuce Seeds**
-- Plant Type;
-    - crop
-- Can be placed on; 
+- Plant Type: [Crop](https://minecraft.fandom.com/wiki/Crops)
+- Obtainable: [World Generation](World%20Generation#Lettuce)
+- Can be placed on:
     - farmland
-- Drops; 
+- Drops:
     - Lettuce Seeds
     - (stage7) Lettuce
-- BlockStates;
-    - stage: 0-3
+- BlockStates: stage: 0-3
 
 [Back to top](#)
+***
 
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/onion_seeds.png?raw=true" alt="onion_seeds" width="128" height="128"/>
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/onion.gif?raw=true" alt="onion_crop" width="128" height="128"/>
+#### Onion Seeds
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/onion_seeds.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/onion_seeds.png "morefood:onion_seeds")
+[![missing.gif](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/onion_crop.gif?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/onion_crop.gif "morefood:onion_crop")
 
-#### **Onion Seeds**
-- Plant Type;
-    - crop
-- Can be placed on; 
+- Plant Type: [Crop](https://minecraft.fandom.com/wiki/Crops)
+- Obtainable: [World Generation](World%20Generation#Onion)
+- Can be placed on:
     - farmland
-- Drops; 
+- Drops:
     - Onion Seeds
     - (stage7) Onion
-- BlockStates;
-    - stage: 0-3
+- BlockStates: stage: 0-3
 
 [Back to top](#)
+***
 
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/pepper_seeds.png?raw=true" alt="pepper_seeds" width="128" height="128"/>
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/pepper.gif?raw=true" alt="pepper_bush" width="128" height="128"/>
+#### Rice Seeds
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/rice_seeds.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/rice_seeds.png "morefood:rice_seeds")
+[![missing.gif](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/rice_crop.gif?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/rice_crop.gif "morefood:rice_crop")
 
-#### **Pepper Seeds**
-- Plant Type;
-    - bush
-- Can be placed on; 
+- Plant Type: [Crop](https://minecraft.fandom.com/wiki/Crops)
+- Obtainable: [World Generation](World%20Generation#Rice)
+- Can be placed on:
+    - farmland
+- Drops:
+    - Rice Seeds
+    - (stage7) Rice
+- BlockStates: stage: 0-3
+
+[Back to top](#)
+***
+
+#### Coffee Beans
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/coffee_beans.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/coffee_beans.png "morefood:coffee_beans")
+[![missing.gif](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/coffee_bush.gif?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/coffee_bush.gif "morefood:coffee_bush")
+
+- Plant Type: [Bush](https://minecraft.fandom.com/wiki/Bush)
+- Obtainable: [World Generation](World%20Generation#Coffee)
+- Can be placed on:
     - Grass Block
     - Dirt
     - Podzol
-- Drops; 
+- Drops:
+    - (stage0) empty
+    - (stage1-3) Coffee Beans
+    - (stage2) Coffee Beans x1-2
+    - (stage3) Coffee Beans x2-3
+- Interact: (stage2) Coffee Beans x1-2
+    - (stage3) Coffee Beans x2-3
+- BlockStates: stage: 0-3
+
+[Back to top](#)
+***
+
+#### Gherkin Seeds
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/gherkin_seeds.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/gherkin_seeds.png "morefood:gherkin_seeds")
+[![missing.gif](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/gherkin_bush.gif?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/gherkin_bush.gif "morefood:gherkin_bush")
+
+- Plant Type: [Bush](https://minecraft.fandom.com/wiki/Bush)
+- Obtainable: [World Generation](World%20Generation#Gherkin)
+- Can be placed on:
+    - Grass Block
+    - Dirt
+    - Podzol
+- Drops:
+    - (stage0) empty
+    - (stage1-3) Gherkin Seeds
+    - (stage2) Gherkin x1-2
+    - (stage3) Gherkin x2-3
+- Interact: (stage2) Gherkin x1-2
+    - (stage3) Gherkin x2-3
+- BlockStates: stage: 0-3
+
+[Back to top](#)
+***
+
+#### Grape Seeds
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/grape_seeds.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/grape_seeds.png "morefood:grape_seeds")
+[![missing.gif](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/grape_bush.gif?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/grape_bush.gif "morefood:grape_bush")
+
+- Plant Type: [Bush](https://minecraft.fandom.com/wiki/Bush)
+- Obtainable: [World Generation](World%20Generation#Grape)
+- Can be placed on:
+    - Grass Block
+    - Dirt
+    - Podzol
+- Drops:
+    - (stage0) empty
+    - (stage1-3) Grape Seeds
+    - (stage2) Grape x1-2
+    - (stage3) Grape x2-3
+- Interact: (stage2) Grape x1-2
+    - (stage3) Grape x2-3
+- BlockStates: stage: 0-3
+
+[Back to top](#)
+***
+
+#### Pepper Seeds
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/pepper_seeds.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/pepper_seeds.png "morefood:pepper_seeds")
+[![missing.gif](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/pepper_bush.gif?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/pepper_bush.gif "morefood:pepper_bush")
+
+- Plant Type: [Bush](https://minecraft.fandom.com/wiki/Bush)
+- Obtainable: [World Generation](World%20Generation#Pepper)
+- Can be placed on:
+    - Grass Block
+    - Dirt
+    - Podzol
+- Drops:
     - (stage0) empty
     - (stage1-3) Pepper Seeds
     - (stage2) Pepper x1-2
     - (stage3) Pepper x2-3
-- Interact;
-    - (stage2) Pepper x1-2
+- Interact: (stage2) Pepper x1-2
     - (stage3) Pepper x2-3
-- BlockStates;
-    - stage: 0-3
+- BlockStates: stage: 0-3
 
 [Back to top](#)
+***
 
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/raspberry_seeds.png?raw=true" alt="raspberry_seeds" width="128" height="128"/>
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/raspberry.gif?raw=true" alt="raspberry_bush" width="128" height="128"/>
+#### Raspberry Seeds
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/raspberry_seeds.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/raspberry_seeds.png "morefood:raspberry_seeds")
+[![missing.gif](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/raspberry_bush.gif?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/raspberry_bush.gif "morefood:raspberry_bush")
 
-#### **Raspberry Seeds**
-- Plant Type;
-    - bush
-- Can be placed on; 
+- Plant Type: [Bush](https://minecraft.fandom.com/wiki/Bush)
+- Obtainable: [World Generation](World%20Generation#Raspberry)
+- Can be placed on:
     - Grass Block
     - Dirt
     - Podzol
-- Drops; 
+- Drops:
     - (stage0) empty
     - (stage1-3) Raspberry Seeds
     - (stage2) Raspberry x1-2
     - (stage3) Raspberry x2-3
-- Interact;
-    - (stage2) Raspberry x1-2
+- Interact: (stage2) Raspberry x1-2
     - (stage3) Raspberry x2-3
-- BlockStates;
-    - stage: 0-3
+- BlockStates: stage: 0-3
 
 [Back to top](#)
+***
 
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/rice_seeds.png?raw=true" alt="rice_seeds" width="128" height="128"/>
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/rice.gif?raw=true" alt="rice_crop" width="128" height="128"/>
+#### Strawberry Seeds
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/strawberry_seeds.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/strawberry_seeds.png "morefood:strawberry_seeds")
+[![missing.gif](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/strawberry_bush.gif?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/strawberry_bush.gif "morefood:strawberry_bush")
 
-#### **Rice Seeds**
-- Plant Type;
-    - crop
-- Can be placed on; 
-    - farmland
-- Drops; 
-    - Rice Seeds
-    - (stage7) Rice
-- BlockStates;
-    - stage: 0-3
-
-[Back to top](#)
-
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/strawberry_seeds.png?raw=true" alt="strawberry_seeds" width="128" height="128"/>
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/strawberry.gif?raw=true" alt="strawberry_bush" width="128" height="128"/>
-
-#### **Strawberry Seeds**
-- Plant Type;
-    - bush
-- Can be placed on; 
+- Plant Type: [Bush](https://minecraft.fandom.com/wiki/Bush)
+- Obtainable: [World Generation](World%20Generation#Strawberry)
+- Can be placed on:
     - Grass Block
     - Dirt
     - Podzol
-- Drops; 
+- Drops:
     - (stage0) empty
     - (stage1-3) Strawberry Seeds
     - (stage2) Strawberry x1-2
     - (stage3) Strawberry x2-3
-- Interact;
-    - (stage2) Strawberry x1-2
+- Interact: (stage2) Strawberry x1-2
     - (stage3) Strawberry x2-3
-- BlockStates;
-    - stage: 0-3
+- BlockStates: stage: 0-3
 
 [Back to top](#)
+***
 
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/tea_seeds.png?raw=true" alt="tea_seeds" width="128" height="128"/>
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/tea.gif?raw=true" alt="tea_bush" width="128" height="128"/>
+#### Tea Seeds
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/tea_seeds.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/tea_seeds.png "morefood:tea_seeds")
+[![missing.gif](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/tea_bush.gif?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/tea_bush.gif "morefood:tea_bush")
 
-#### **Tea Seeds**
-- Plant Type;
-    - bush
-- Can be placed on; 
+- Plant Type: [Bush](https://minecraft.fandom.com/wiki/Bush)
+- Obtainable: [World Generation](World%20Generation#Tea)
+- Can be placed on:
     - Grass Block
     - Dirt
     - Podzol
-- Drops; 
+- Drops:
     - (stage0) empty
     - (stage1-3) Tea Seeds
     - (stage2) Tea x1-2
     - (stage3) Tea x2-3
-- Interact;
-    - (stage2) Tea Leaves x1-2
+- Interact: (stage2) Tea Leaves x1-2
     - (stage3) Tea Leaves x2-3
-- BlockStates;
-    - stage: 0-3
+- BlockStates: stage: 0-3
 
 [Back to top](#)
+***
 
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/tomato_seeds.png?raw=true" alt="tomato_seeds" width="128" height="128"/>
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/tomato.gif?raw=true" alt="tomato_bush" width="128" height="128"/>
+#### Tomato Seeds
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/tomato_seeds.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/tomato_seeds.png "morefood:tomato_seeds")
+[![missing.gif](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/tomato_bush.gif?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/tomato_bush.gif "morefood:tomato_bush")
 
-#### **Tomato Seeds**
-- Plant Type;
-    - bush
-- Can be placed on; 
+- Plant Type: [Bush](https://minecraft.fandom.com/wiki/Bush)
+- Obtainable: [World Generation](World%20Generation#Tomato)
+- Can be placed on:
     - Grass Block
     - Dirt
     - Podzol
-- Drops; 
+- Drops:
     - (stage0) empty
     - (stage1-3) Tomato Seeds
     - (stage2) Tomato x1-2
     - (stage3) Tomato x2-3
-- Interact;
-    - (stage2) Tomato x1-2
+- Interact: (stage2) Tomato x1-2
     - (stage3) Tomato x2-3
-- BlockStates;
-    - stage: 0-3
+- BlockStates: stage: 0-3
 
 [Back to top](#)
+***
 
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/vanilla_seeds.png?raw=true" alt="vanilla_seeds" width="128" height="128"/>
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/vanilla.gif?raw=true" alt="vanilla_bush" width="128" height="128"/>
+#### Vanilla Seeds
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/vanilla_seeds.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/vanilla_seeds.png "morefood:vanilla_seeds")
+[![missing.gif](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/vanilla_bush.gif?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/vanilla_bush.gif "morefood:vanilla_bush")
 
-#### **Vanilla Seeds**
-- Plant Type;
-    - bush
-- Can be placed on; 
+- Plant Type: [Bush](https://minecraft.fandom.com/wiki/Bush)
+- Obtainable: [World Generation](World%20Generation#Vanilla)
+- Can be placed on:
     - Grass Block
     - Dirt
     - Podzol
-- Drops; 
+- Drops:
     - (stage0) empty
     - (stage1-3) Vanilla Seeds
     - (stage2) Vanilla Pod x1-2
     - (stage3) Vanilla Pod x2-3
-- Interact;
-    - (stage2) Vanilla Pod x1-2
+- Interact: (stage2) Vanilla Pod x1-2
     - (stage3) Vanilla Pod x2-3
-- BlockStates;
-    - stage: 0-3
+- BlockStates: stage: 0-3
 
 [Back to top](#)
+***
 
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/apple_sapling.png?raw=true" alt="apple_sapling" width="128" height="128"/>
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/apple_sapling.png?raw=true" alt="apple_sapling" width="128" height="128"/>
+#### Apple Sapling
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/apple_sapling.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/apple_sapling.png "morefood:apple_sapling")
+[![missing.gif](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/apple_sapling.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/apple_sapling.png "morefood:apple_sapling")
 
-#### **Apple Sapling**
-- Plant Type;
-    - sapling
-- Can be placed on; 
+- Plant Type: [Sapling](https://minecraft.fandom.com/wiki/Sapling)
+- Obtainable: [World Generation](World%20Generation#Apple)
+- Can be placed on:
     - Grass Block
     - Dirt
     - Podzol
-- Drops; 
+- Drops:
     - Apple Sapling
-- BlockStates;
-    - stage: 0-1
+- BlockStates: stage: 0-1
 - Other
     - Places apple tree when fully grown
 
 [Back to top](#)
+***
 
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/banana_sapling.png?raw=true" alt="banana_sapling" width="128" height="128"/>
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/banana_sapling.png?raw=true" alt="banana_sapling" width="128" height="128"/>
+#### Banana Sapling
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/banana_sapling.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/banana_sapling.png "morefood:banana_sapling")
+[![missing.gif](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/banana_sapling.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/banana_sapling.png "morefood:banana_sapling")
 
-#### **Banana Sapling**
-- Plant Type;
-    - sapling
-- Can be placed on; 
+- Plant Type: [Sapling](https://minecraft.fandom.com/wiki/Sapling)
+- Obtainable: [World Generation](World%20Generation#Banana)
+- Can be placed on:
     - Grass Block
     - Dirt
     - Podzol
-- Drops; 
+- Drops:
     - Banana Sapling
-- BlockStates;
-    - stage: 0-1
+- BlockStates: stage: 0-1
 - Other
     - Places banana tree when fully grown
 
 [Back to top](#)
+***
 
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/lemon_sapling.png?raw=true" alt="lemon_sapling" width="128" height="128"/>
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/lemon_sapling.png?raw=true" alt="lemon_sapling" width="128" height="128"/>
+#### Lemon Sapling
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/lemon_sapling.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/lemon_sapling.png "morefood:lemon_sapling")
+[![missing.gif](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/lemon_sapling.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/lemon_sapling.png "morefood:lemon_sapling")
 
-#### **Lemon Sapling**
-- Plant Type;
-    - sapling
-- Can be placed on; 
+- Plant Type: [Sapling](https://minecraft.fandom.com/wiki/Sapling)
+- Obtainable: [World Generation](World%20Generation#Lemon)
+- Can be placed on:
     - Grass Block
     - Dirt
     - Podzol
-- Drops; 
+- Drops:
     - Lemon Sapling
-- BlockStates;
-    - stage: 0-1
+- BlockStates: stage: 0-1
 - Other
     - Places lemon tree when fully grown
 
 [Back to top](#)
+***
 
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/olive_sapling.png?raw=true" alt="olive_sapling" width="128" height="128"/>
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/olive_sapling.png?raw=true" alt="olive_sapling" width="128" height="128"/>
+#### Olive Sapling
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/olive_sapling.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/olive_sapling.png "morefood:olive_sapling")
+[![missing.gif](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/olive_sapling.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/olive_sapling.png "morefood:olive_sapling")
 
-#### **Olive Sapling**
-- Plant Type;
-    - sapling
-- Can be placed on; 
+- Plant Type: [Sapling](https://minecraft.fandom.com/wiki/Sapling)
+- Obtainable: [World Generation](World%20Generation#Olive)
+- Can be placed on:
     - Grass Block
     - Dirt
     - Podzol
-- Drops; 
+- Drops:
     - Olive Sapling
-- BlockStates;
-    - stage: 0-1
+- BlockStates: stage: 0-1
 - Other
     - Places olive tree when fully grown
 
 [Back to top](#)
+***
 
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/orange_sapling.png?raw=true" alt="orange_sapling" width="128" height="128"/>
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/orange_sapling.png?raw=true" alt="orange_sapling" width="128" height="128"/>
+#### Orange Sapling
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/orange_sapling.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/orange_sapling.png "morefood:orange_sapling")
+[![missing.gif](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/orange_sapling.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/orange_sapling.png "morefood:orange_sapling")
 
-#### **Orange Sapling**
-- Plant Type;
-    - sapling
-- Can be placed on; 
+- Plant Type: [Sapling](https://minecraft.fandom.com/wiki/
+- Obtainable: [World Generation](World%20Generation#Orange))
+- Can be placed on:
     - Grass Block
     - Dirt
     - Podzol
-- Drops; 
+- Drops:
     - Orange Sapling
-- BlockStates;
-    - stage: 0-1
+- BlockStates: stage: 0-1
 - Other
     - Places orange tree when fully grown
 
 [Back to top](#)
+***
 
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/palm_sapling.png?raw=true" alt="palm_sapling" width="128" height="128"/>
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/palm_sapling.png?raw=true" alt="palm_sapling" width="128" height="128"/>
+#### Palm Sapling
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/palm_sapling.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/palm_sapling.png "morefood:palm_sapling")
+[![missing.gif](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/palm_sapling.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/palm_sapling.png "morefood:palm_sapling")
 
-#### **Palm Sapling**
-- Plant Type;
-    - sapling
-- Can be placed on; 
+- Plant Type: [Sapling](https://minecraft.fandom.com/wiki/
+- Obtainable: [World Generation](World%20Generation#Barley)Palm)
+- Can be placed on:
     - Grass Block
     - Dirt
     - Podzol
-- Drops; 
+- Drops:
     - Palm Sapling
-- BlockStates;
-    - stage: 0-1
+- BlockStates: stage: 0-1
 - Other
     - Places palm tree when fully grown
 
 [Back to top](#)
+***
 
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/plum_sapling.png?raw=true" alt="plum_sapling" width="128" height="128"/>
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/plum_sapling.png?raw=true" alt="plum_sapling" width="128" height="128"/>
+#### Plum Sapling
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/plum_sapling.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/plum_sapling.png "morefood:plum_sapling")
+[![missing.gif](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/plum_sapling.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/blocks/plum_sapling.png "morefood:plum_sapling")
 
-#### **Plum Sapling**
-- Plant Type;
-    - sapling
-- Can be placed on; 
+- Plant Type: [Sapling](https://minecraft.fandom.com/wiki/Sapling)
+- Obtainable: [World Generation](World%20Generation#Plum)
+- Can be placed on:
     - Grass Block
     - Dirt
     - Podzol
-- Drops; 
+- Drops:
     - Plum Sapling
-- BlockStates;
-    - stage: 0-1
+- BlockStates: stage: 0-1
 - Other
     - Places plum tree when fully grown
 
-
 [Back to top](#)
+***
