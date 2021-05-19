@@ -4,7 +4,7 @@
 - [Datapack Edition](Editions#Datapack%20Edition "open `datapack_edition`")
 
 ### Vegetation
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/coffee_bush.png?raw=true" alt="missing.png" width="256" height="256"/>
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/coffee_bush.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/coffee_bush.png "minecraft:coffee_bush")
 
 #### Coffee
 - Type: bush
@@ -22,7 +22,7 @@
         - [River](https://minecraft.fandom.com/wiki/River "minecraft:river")
 
 ***
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/vanilla_bush.png?raw=true" alt="missing.png" width="256" height="256"/>
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/vanilla_bush.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/vanilla_bush.png "minecraft:vanilla_bush")
 
 #### Vanilla
 - Type: bush
@@ -40,7 +40,7 @@
         - [River](https://minecraft.fandom.com/wiki/River "minecraft:river")
     
 ***
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/gherkin_bush.png?raw=true" alt="missing.png" width="256" height="256"/>
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/gherkin_bush.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/gherkin_bush.png "minecraft:gherkin_bush")
 
 #### Gherkin
 - Type: bush
@@ -58,7 +58,7 @@
         - [River](https://minecraft.fandom.com/wiki/River "minecraft:river")
      
 ***
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/grape_bush.png?raw=true" alt="missing.png" width="256" height="256"/>
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/grape_bush.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/grape_bush.png "minecraft:grape_bush")
 
 #### Grape
 - Type: bush
@@ -76,7 +76,7 @@
         - [River](https://minecraft.fandom.com/wiki/River "minecraft:river")
     
 ***
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/pepper_bush.png?raw=true" alt="missing.png" width="256" height="256"/>
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/pepper_bush.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/pepper_bush.png "minecraft:pepper_bush")
 
 #### Pepper
 - Type: bush
@@ -94,7 +94,7 @@
         - [River](https://minecraft.fandom.com/wiki/River "minecraft:river")
     
 ***
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/rasberry_bush.png?raw=true" alt="missing.png" width="256" height="256"/>
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/raspberry_bush.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/raspberry_bush.png "minecraft:raspberry_bush")
 
 #### Raspberry
 - Type: bush
@@ -112,7 +112,7 @@
         - [River](https://minecraft.fandom.com/wiki/River "minecraft:river")
     
 ***
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/tea_bush.png?raw=true" alt="missing.png" width="256" height="256"/>
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/tea_bush.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/tea_bush.png "minecraft:tea_bush")
 
 #### Tea
 - Type: bush
@@ -130,7 +130,7 @@
         - [River](https://minecraft.fandom.com/wiki/River "minecraft:river")
     
 ***
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/tomato_bush.png?raw=true" alt="missing.png" width="256" height="256"/>
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/tomato_bush.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/tomato_bush.png "minecraft:tomato_bush")
 
 #### Tomato
 - Type: bush
@@ -148,7 +148,7 @@
         - [River](https://minecraft.fandom.com/wiki/River "minecraft:river")
     
 ***
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/strawberry_bush.png?raw=true" alt="missing.png" width="256" height="256"/>
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/strawberry_bush.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/strawberry_bush.png "minecraft:strawberry_bush")
 
 #### Strawberry
 - Type: bush
@@ -166,10 +166,10 @@
         - [River](https://minecraft.fandom.com/wiki/River "minecraft:river")
     
 ***
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/barley_crop.png?raw=true" alt="missing.png" width="256" height="256"/>
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/barley_crop_plot.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/barley_crop_plot.png "minecraft:barley_crop_plot")
 
 #### Barley
-- Type: crop
+- Type: crop_plot
 - Drops: [barley](Plants#barley "morefood:barley")
 - Renewable: yes
 - Biome Tags: 
@@ -184,10 +184,10 @@
         - [River](https://minecraft.fandom.com/wiki/River "minecraft:river")
     
 ***
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/corn_crop.png?raw=true" alt="missing.png" width="256" height="256"/>
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/corn_crop_plot.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/corn_crop_plot.png "minecraft:corn_crop_plot")
 
 #### Corn
-- Type: crop
+- Type: crop_plot
 - Drops: [corn on cob](Items#corn-on-cob "morefood:corn_on_cob"), [corn](Plants#corn "morefood:corn")
 - Renewable: yes
 - Biome Tags: 
@@ -202,10 +202,10 @@
         - [River](https://minecraft.fandom.com/wiki/River "minecraft:river")
     
 ***
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/hops_crop.png?raw=true" alt="missing.png" width="256" height="256"/>
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/hops_crop_plot.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/hops_crop_plot.png "minecraft:hops_crop_plot")
 
 #### Hops
-- Type: crop
+- Type: crop_plot
 - Drops: [hops](Items#hops "morefood:hops"), [hop seeds](Plants#hop_seeds "morefood:hop_seeds")
 - Renewable: yes
 - Biome Tags: 
@@ -220,10 +220,10 @@
         - [River](https://minecraft.fandom.com/wiki/River "minecraft:river")
     
 ***
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/lettuce_crop.png?raw=true" alt="missing.png" width="256" height="256"/>
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/lettuce_crop_plot.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/lettuce_crop_plot.png "minecraft:lettuce_crop_plot")
 
 #### Lettuce
-- Type: crop
+- Type: crop_plot
 - Drops: [lettuce](Items#lettuce "morefood:lettuce"), [lettuce seeds](Plants#lettuce-seeds "morefood:lettuce_seeds")
 - Renewable: yes
 - Biome Tags: 
@@ -238,10 +238,10 @@
         - [River](https://minecraft.fandom.com/wiki/River "minecraft:river")
     
 ***
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/onion_crop.png?raw=true" alt="missing.png" width="256" height="256"/>
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/onion_crop_plot.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/onion_crop_plot.png "minecraft:onion_crop_plot")
 
 #### Onion
-- Type: crop
+- Type: crop_plot
 - Drops: [onion](Items#onion "morefood:onion"), [onion seeds](Plants#onion-seeds "morefood:onion_seeds")
 - Renewable: yes
 - Biome Tags: 
@@ -256,10 +256,10 @@
         - [River](https://minecraft.fandom.com/wiki/River "minecraft:river")
 
 ***
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/rice_crop.png?raw=true" alt="missing.png" width="256" height="256"/>
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/rice_crop_plot.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/rice_crop_plot.png "minecraft:rice_crop_plot")
 
 #### Rice
-- Type: crop
+- Type: crop_plot
 - Drops: [rice](Items#rice "morefood:rice"), [rice seeds](Plants#rice-seeds "morefood:rice_seeds")
 - Renewable: yes
 - Biome Tags: 
@@ -274,7 +274,7 @@
         - [River](https://minecraft.fandom.com/wiki/River "minecraft:river")
 
 ***
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/olive_tree.png?raw=true" alt="missing.png" width="256" height="256"/>
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/olive_tree.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/olive_tree.png "minecraft:olive_tree")
 
 #### Olive
 - Type: tree
@@ -294,7 +294,7 @@
         - [River](https://minecraft.fandom.com/wiki/River "minecraft:river")
 
 ***
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/apple_tree.png?raw=true" alt="missing.png" width="256" height="256"/>
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/apple_tree.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/apple_tree.png "minecraft:apple_tree")
 
 #### Apple
 - Type: tree
@@ -314,7 +314,7 @@
         - [River](https://minecraft.fandom.com/wiki/River "minecraft:river")
     
 ***
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/banana_tree.png?raw=true" alt="missing.png" width="256" height="256"/>
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/banana_tree.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/banana_tree.png "minecraft:banana_tree")
 
 #### Banana
 - Type: tree
@@ -334,7 +334,7 @@
         - [River](https://minecraft.fandom.com/wiki/River "minecraft:river")
     
 ***
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/lemon_tree.png?raw=true" alt="missing.png" width="256" height="256"/>
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/lemon_tree.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/lemon_tree.png "minecraft:lemon_tree")
 
 #### Lemon 
 - Type: tree
@@ -354,7 +354,7 @@
         - [River](https://minecraft.fandom.com/wiki/River "minecraft:river")
     
 ***
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/orange_tree.png?raw=true" alt="missing.png" width="256" height="256"/>
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/orange_tree.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/orange_tree.png "minecraft:orange_tree")
 
 #### Orange
 - Type: tree
@@ -374,7 +374,7 @@
         - [River](https://minecraft.fandom.com/wiki/River "minecraft:river")
     
 ***
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/palm_tree.png?raw=true" alt="missing.png" width="256" height="256"/>
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/palm_tree.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/palm_tree.png "minecraft:palm_tree")
 
 #### Palm
 - Type: tree
@@ -394,7 +394,7 @@
         - [River](https://minecraft.fandom.com/wiki/River "minecraft:river")
     
 ***
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/plum_tree.png?raw=true" alt="missing.png" width="256" height="256"/>
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/plum_tree.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/plum_tree.png "minecraft:plum_tree")
 
 #### Plum
 - Type: tree
@@ -418,22 +418,22 @@
 
 ### Structures
 
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/acacia_barn.png?raw=true" alt="missing.png" width="256" height="256"/>
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/acacia_barn.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/acacia_barn.png "minecraft:acacia_barn")
 
 #### Acacia Barn
 - Type: tree
 - Siding Type: [Acacia Planks](https://minecraft.fandom.com/wiki/Planks "minecraft:acacia_planks")
 - Loot Chest Contents:
-    - Crop Type seeds
+    - crop_plot Type seeds
     - [Iron Hoe](https://minecraft.fandom.com/wiki/Hoe "minecraft:iron_hoe")
     - [Stone Hoe](https://minecraft.fandom.com/wiki/Hoe "minecraft:stone_hoe")
-- Crop Type:
-    - [Barley](Plants#barley-seeds "minecraft:barley_crop")
-    - [Corn](Plants#corn "minecraft:corn_crop")
-    - [Hops](Plants#hops-seeds "minecraft:hops_crop")
-    - [Lettuce](Plants#lettuce-seeds "minecraft:lettuce_crop")
-    - [Onion](Plants#onion-seeds "minecraft:onion_crop")
-    - [Rice](Plants#rice-seeds "minecraft:rice_crop")
+- crop_plot Type:
+    - [Barley](Plants#barley-seeds "minecraft:barley_crop_plot")
+    - [Corn](Plants#corn "minecraft:corn_crop_plot")
+    - [Hops](Plants#hops-seeds "minecraft:hops_crop_plot")
+    - [Lettuce](Plants#lettuce-seeds "minecraft:lettuce_crop_plot")
+    - [Onion](Plants#onion-seeds "minecraft:onion_crop_plot")
+    - [Rice](Plants#rice-seeds "minecraft:rice_crop_plot")
 - Biome Tags: 
     - Whitelisted:
         - [Savanna](https://minecraft.fandom.com/wiki/Savanna "minecraft:savanna")
