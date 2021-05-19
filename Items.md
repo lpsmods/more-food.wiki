@@ -131,7 +131,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: no
 - Restores: 
-- using_converts_to: [bowl](URL "minecraft:bowl")
+- using_converts_to: [bowl](https://minecraft.fandom.com/wiki/Bowl "minecraft:bowl")
 - Obtainable: recipe
 ***
 
@@ -258,7 +258,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: no
 - Restores: 
-- using_converts_to: [Bowl](URL "minecraft:bowl")
+- using_converts_to: [Bowl](https://minecraft.fandom.com/wiki/Bowl "minecraft:bowl")
 - Obtainable: recipe
 ***
 
@@ -386,7 +386,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Restores: 
-- using_converts_to: [Bowl](URL "minecraft:bowl")
+- using_converts_to: [Bowl](https://minecraft.fandom.com/wiki/Bowl "minecraft:bowl")
 - Obtainable: recipe
 ***
 
@@ -448,12 +448,12 @@ This page is planned to be reformatted in the future.
 ***
 
 #### Ice Bowl
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/ice_bowl.png?raw=true" alt="missing.png" width="128" height="128"/>
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/icecream_bowl.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
 - Stackable: no
 - Restores: 
-- using_converts_to: [Bowl](URL "minecraft:bowl")
+- using_converts_to: [Bowl](https://minecraft.fandom.com/wiki/Bowl "minecraft:bowl")
 - Obtainable: recipe
 ***
 
@@ -826,7 +826,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: no
 - Restores: 
-- using_converts_to: [Bowl](URL "minecraft:bowl")
+- using_converts_to: [Bowl](https://minecraft.fandom.com/wiki/Bowl "minecraft:bowl")
 - Obtainable: recipe
 ***
 
@@ -836,7 +836,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: no
 - Restores: 
-- using_converts_to: [Bowl](URL "minecraft:bowl")
+- using_converts_to: [Bowl](https://minecraft.fandom.com/wiki/Bowl "minecraft:bowl")
 - Obtainable: recipe
 ***
 
@@ -874,7 +874,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: no
 - Restores: 
-- using_converts_to: [Bowl](URL "minecraft:bowl")
+- using_converts_to: [Bowl](https://minecraft.fandom.com/wiki/Bowl "minecraft:bowl")
 - Obtainable: recipe
 ***
 
@@ -1115,7 +1115,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: no
 - Restores: 
-- using_converts_to: [Bowl](URL "minecraft:bowl")
+- using_converts_to: [Bowl](https://minecraft.fandom.com/wiki/Bowl "minecraft:bowl")
 - Obtainable: recipe
 ***
 
@@ -1175,7 +1175,7 @@ This page is planned to be reformatted in the future.
 ***
 
 #### Shroomlight Slices
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/shrromlight_slice.png?raw=true" alt="missing.png" width="128" height="128"/>
+<img src="https://raw.githubusercontent.com/legopitstop/Lots-More-Food-Mods/main/.github/ASSETS/items/shroomlight_slices.png" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
 - Stackable: yes(64)
@@ -1313,7 +1313,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: no
 - Restores: 
-- using_converts_to: [Bowl](URL "minecraft:bowl")
+- using_converts_to: [Bowl](https://minecraft.fandom.com/wiki/Bowl "minecraft:bowl")
 - Obtainable: recipe
 ***
 
@@ -1323,7 +1323,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(16)
 - Restores: 
-- using_converts_to: [Glass Bottle](URL "minecraft:glass_bottle")
+- using_converts_to: [Glass Bottle](https://minecraft.fandom.com/wiki/Glass_Bottle "minecraft:glass_bottle")
 - Obtainable: recipe
 ***
 
@@ -1333,7 +1333,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: no
 - Restores: 
-- using_converts_to: [Bowl](URL "minecraft:bowl")
+- using_converts_to: [Bowl](https://minecraft.fandom.com/wiki/Bowl "minecraft:bowl")
 - Obtainable: recipe
 ***
 
@@ -1691,21 +1691,12 @@ This page is planned to be reformatted in the future.
 ***
 
 #### Corn on Cob
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/corn_on_cob.png?raw=true" alt="missing.png" width="128" height="128"/>
+<img src="https://raw.githubusercontent.com/legopitstop/Lots-More-Food-Mods/main/.github/ASSETS/items/corn_cob.png" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
 - Stackable: yes(64)
 - Restores: 
 - Obtainable: [World Generation](World%20Generation#Corn)
-***
-
-#### Dark Chocolate Covered Apple
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/dark_chocolate_covered_apple.png?raw=true" alt="missing.png" width="128" height="128"/>
-
-- Renewable: yes
-- Stackable: yes(64)
-- Restores: 
-- Obtainable: recipe
 ***
 
 #### Gherkin
@@ -1751,15 +1742,6 @@ This page is planned to be reformatted in the future.
 - Stackable: yes(64)
 - Restores: 
 - Obtainable: [World Generation](World%20Generation#Lettuce)
-***
-
-#### Milk Chocolate Covered Apple
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/milk_chocolate_covered_apple.png?raw=true" alt="missing.png" width="128" height="128"/>
-
-- Renewable: yes
-- Stackable: yes(64)
-- Restores: 
-- Obtainable: recipe
 ***
 
 #### Olives
@@ -1860,16 +1842,6 @@ This page is planned to be reformatted in the future.
 - Restores: 
 - Obtainable: [World Generation](World%20Generation#Vanilla)
 ***
-
-#### White Chocolate Covered Apple
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/white_chocolate_covered_apple.png?raw=true" alt="missing.png" width="128" height="128"/>
-
-- Renewable: yes
-- Stackable: yes(64)
-- Restores: 
-- Obtainable: recipe
-***
-
 
 [Back to top](#)
 ### List of all Ingredient Items
@@ -2009,7 +1981,7 @@ This page is planned to be reformatted in the future.
 ***
 
 #### Fry Wrapping
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/fry_wrapping.png?raw=true" alt="missing.png" width="128" height="128"/>
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/fry_wrapper.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
 - Stackable: yes(64)
@@ -2018,7 +1990,7 @@ This page is planned to be reformatted in the future.
 ***
 
 #### Gelatin Powder
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/gelatin_powder.png?raw=true" alt="missing.png" width="128" height="128"/>
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/gelatin.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
 - Stackable: yes(64)
@@ -2027,7 +1999,7 @@ This page is planned to be reformatted in the future.
 ***
 
 #### Hot Beverage Cup
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/hot_bevearge_cup.png?raw=true" alt="missing.png" width="128" height="128"/>
+<img src="https://raw.githubusercontent.com/legopitstop/Lots-More-Food-Mods/main/.github/ASSETS/items/hot_beverage_cup.png" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
 - Stackable: yes(64)
