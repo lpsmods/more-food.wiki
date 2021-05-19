@@ -1,41 +1,83 @@
+| Table Of Contents |
+| :---------------- |
+| [Addon Edition](#addon-edition) |
+| [Datapack Edition](#datapack-edition) |
+| [Forge Edition](#forge-edition) |
+| [Foot Notes](#foot-notes) |
+
+
+***
 ## Addon Edition
-### WHERE CAN I FIND MORE FOOD RECIPES?
+### WHERE CAN I FIND THE RECIPES?
 > You can find all the recipes in a google doc, in the future all the recipes will be ingame. [Recipe Page](https://legopitstop.weebly.com/recipes-morefood.html)
 
 ### ​MORE FOOD TROUBLESHOOTING
-> Bedrock/PE/Windows 10:
-> - Did you turn on experimental gameplay.
+> Things to check:
+> - Did you turn on experimental gameplay. (Holiday Creator Features and Creation of Custom Biomes.)
 > - Do you have the resource and behavior pack installed on the world.
+> - Do you have the latest version of the addon? <sup>[1](#1)</sup>
 
 ### WHERE IS THE CUSTOM CRAFTING TABLE?
-> On the bedrock version of the pack there is no custom crafting table, just use a regular crafting table.
+> In Bedrock edition their is no custom crafting table. Use the regular *Minecraft* [Crafting Table](https://minecraft.fandom.com/wiki/Crafting_Table "minecraft:crafting_table")
 
-### HOW TO ACTIVATE PACK TESTING?
-> Pack testing only works on Windows 10 (tested on) follow the steps below:
-​> Turn on pack testing for plantable seeds & more!
+### HOW TO ACTIVATE HOLIDAY FEATURES?
+
+> Turn on pack testing for holiday releated foods, like Halloween or Christmas!
 > 1. Go to behavior packs
 > 2. Select a pack and click the gear/settings
-> 3. Slide the slider to the left until it says "testing - ON"
+> 3. Slide the slider to the left until it says "Holiday Features - ON"
 > 4. Do the same for the resource pack.
 
 ### WHERE IS THE RECIPE BOOK?
-> Minecraft bedrock doesn't support custom items in the recipe book, there are plans to add a custom recipe book, but that will take a lot of time which I don't have for now look in the google doc for recipes.
+> If you are playing in Minecraft 1.16 items should be showing up in the creative inventory and recipe book. But due to [MCPE-64487](https://bugs.mojang.com/browse/MCPE-64487 "MCPE-64487") Custom blocks do not show. 
 
-### WHY IS THE FOOD NOT IN THE CREATIVE INVENTORY?
-> Minecraft bedrock doesn't support custom items in the creative inventory. you can use the `/function` command to easily get the items in creative.
+### HOW TO GET THE PLANTS?
+> Plants should generate around your world if you set Experimental Gameplay option 'Creation of Custom Biomes' to ON. <sup>[2](#2)</sup>
 
+***
 ## Datapack Edition
-### WHERE CAN I FIND MORE FOOD RECIPES?
-> ​You can find all the recipes in a google doc, in the future all the recipes will be ingame. [Recipe Page](https://legopitstop.weebly.com/recipes-morefood.html)
+### WHERE CAN I FIND THE RECIPES?
+> You can find all the recipes in a google doc, in the future all the recipes will be ingame. [Recipe Page](https://legopitstop.weebly.com/recipes-morefood.html)
 
 ### MORE FOOD TROUBLESHOOTING
-> Java Edition:
-> - Did you open the .zip after downloading
-> - Did you install the data pack and resource pack into their folders
+> Things to check:
+> - Did you open the .zip after downloading?
+> - Did you install the data pack and resource pack into their folders?
+> - Did you run `/reload` when installing the datapack?
 > - Do you also have "[Legopitstop's Rcore Recipe API](https://www.curseforge.com/minecraft/customization/legopitstops-recipe-core-datapack)" installed  (resource & datapack)
-> - Did you try running the /reload command
+> - Make sure you have the latest version installed. <sup>[1](#1)</sup>
 
 ### HOW DO I CRAFT THE FOOD?
-> Make sure you have "LPS Recipe Core API" installed. once you have installed you can rename a crafting table to `Custom Crafting Table` or `Food Crafting Table` then place and use.
+> Make sure you have "LPS Recipe Core API" installed. Once you have installed you can rename a crafting table to `Custom Crafting Table` or `Food Crafting Table` then place and use. This is beacuse the items use NBT (Named Binary Tags) which isnt supported inside the crafting table. To to make it craftable we had to make our own custom crafting table that can handle NBT.
 
+### HOW TO GET THE PLANTS?
+> Right now you are going to have to install a seperate datapack [More Plants](https://www.curseforge.com/minecraft/customization/more-plants-datapack) to get all the plants. Note that the World generation inside the pack is INDEV and their may be some lag issues.
+
+***
 ## Forge Edition
+### WHERE CAN I FIND THE RECIPES?
+> You can find all the recipes in a google doc, in the future all the recipes will be ingame. [Recipe Page](https://legopitstop.weebly.com/recipes-morefood.html) <sup>[3](#3)</sup>
+
+### MORE FOOD TROUBLESHOOTING
+> Things to check:
+> - Did you properly place the .jar file in the MOD's folder?
+> - Make sure you have the required version of [Forge](https://files.minecraftforge.net/net/minecraftforge/forge/) for the mod.
+> - Make sure you have the latest version installed. <sup>[1](#1)</sup>
+
+### WHERE IS THE CUSTOM CRAFTING TABLE?
+> In Forge edition their is no custom crafting table. Use the regular *Minecraft* [Crafting Table](https://minecraft.fandom.com/wiki/Crafting_Table "minecraft:crafting_table") <sup>[3](#3)</sup>
+
+### HOW TO GET THE PLANTS?
+> Right now plants do not naturally generate in the world. Consider supporting me to see this feature get added!
+
+***
+
+## Foot Notes
+### 1
+> You can always get the latest up-to-date version using [MCPEDL](https://mcpedl.com/lots-more-food-bedrock-addon/) *(bedrock edition)* or [Curseforge](https://www.curseforge.com/minecraft/customization/lots-more-food-datapack) *(Datapack Edition & Forge Edition)*. Any other sites may not have the latest version and is recomended to only use MCPEDL and Curseforge.
+
+### 2
+> Right now you cannot get the saplings. You are going to have to stay their and harvest the fruit from the trees.
+
+### 3
+> You can use [JEI (Just Enough Items)](https://www.curseforge.com/minecraft/mc-mods/jei) to see all the recipes.
