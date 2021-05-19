@@ -56,9 +56,9 @@ This page is planned to be reformatted in the future.
 - using_converts_to: [Beer Glass](#beer-glass "morefood:beer_glass")
 - Obtainable: recipe
 - Effects:
-    - speed 20 20
-    - nausea 15 1
-    - blindness 15 2
+    - [speed](https://minecraft.fandom.com/wiki/Speed "minecraft:speed") 20 20
+    - [nausea](https://minecraft.fandom.com/wiki/Nausea "minecraft:nausea") 15 1
+    - [blindness](https://minecraft.fandom.com/wiki/Blindness "minecraft:blindness") 15 2
 ***
 
 #### Blue Cupcake
@@ -199,9 +199,9 @@ This page is planned to be reformatted in the future.
 - using_converts_to: [Empty Tumbler Glass](#empty-tumbler-glass "morefood:empty_tumbler_glass")
 - Obtainable: recipe
 - Effects:
-    - speed 20 20
-    - nausea 15 1
-    - blindness 15 2
+    - [speed](https://minecraft.fandom.com/wiki/Speed "minecraft:speed") 20 20
+    - [nausea](https://minecraft.fandom.com/wiki/Nausea "minecraft:nausea") 15 1
+    - [blindness](https://minecraft.fandom.com/wiki/Blindness "minecraft:blindness") 15 2
 ***
 
 #### Coconut Meat
@@ -249,7 +249,7 @@ This page is planned to be reformatted in the future.
 - Stackable: yes(64)
 - Obtainable: creative only
 - effects:
-    - hunger 30 0
+    - [hunger](https://minecraft.fandom.com/wiki/Hunger "minecraft:hunger") 30 0
 ***
 
 #### Custard
@@ -813,11 +813,11 @@ This page is planned to be reformatted in the future.
 - Restores: 
 - Obtainable: recipe
 - Effects:
-    - instant_health 60 1
-    - resistance 240 0
-    - absorption 240 3
-    - strength 240 0
-    - haste 240 2
+    - [instant_health](https://minecraft.fandom.com/wiki/Instant_Health "minecraft:instant_health") 60 1
+    - [resistance](https://minecraft.fandom.com/wiki/Resistance "minecraft:resistance") 240 0
+    - [absorption](https://minecraft.fandom.com/wiki/Absorption "minecraft:absorption") 240 3
+    - [strength](https://minecraft.fandom.com/wiki/Strength "minecraft:strength") 240 0
+    - [haste](https://minecraft.fandom.com/wiki/Haste "minecraft:hast") 240 2
 ***
 
 #### Netherwart Chicken Soup
@@ -1104,9 +1104,9 @@ This page is planned to be reformatted in the future.
 - using_converts_to: [Wine Glass](#wine-glass "morefood:wine_glass")
 - Obtainable: recipe
 - Effects:
-    - speed 20 20
-    - nausea 15 1
-    - blindness 15 2
+    - [speed](https://minecraft.fandom.com/wiki/Speed "minecraft:speed") 20 20
+    - [nausea](https://minecraft.fandom.com/wiki/Nausea "minecraft:nausea") 15 1
+    - [blindness](https://minecraft.fandom.com/wiki/Blindness "minecraft:blindness") 15 2
 ***
 
 #### Rice Pudding
@@ -1184,7 +1184,7 @@ This page is planned to be reformatted in the future.
     - drops when breaking a [Shroomlight](https://minecraft.fandom.com/wiki/Shroomlight "minecraft:shroomlight") block
 
 - Effects:
-    - glowing <sup>[JE only]</sup>
+    - [glowing](https://minecraft.fandom.com/wiki/Glowing "minecraft:glowing") <sup>[JE only]</sup>
 ***
 
 #### Smoothie Banana
@@ -1483,9 +1483,9 @@ This page is planned to be reformatted in the future.
 - using_converts_to: [Wine Glass](#wine-glass "morefood:wine_glass")
 - Obtainable: recipe
 - Effects:
-    - speed 20 20
-    - nausea 15 1
-    - blindness 15 2
+    - [speed](https://minecraft.fandom.com/wiki/Speed "minecraft:speed") 20 20
+    - [nausea](https://minecraft.fandom.com/wiki/Nausea "minecraft:nausea") 15 1
+    - [blindness](https://minecraft.fandom.com/wiki/Blindness "minecraft:blindness") 15 2
 ***
 
 #### toast
