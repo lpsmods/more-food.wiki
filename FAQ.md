@@ -22,7 +22,7 @@
 
 ### HOW TO ACTIVATE HOLIDAY FEATURES?
 
-> Turn on pack testing for holiday releated foods, like Halloween or Christmas!
+> Turn on pack testing for holiday-related foods, like Halloween or Christmas!
 > 1. Go to behavior packs
 > 2. Select a pack and click the gear/settings
 > 3. Slide the slider to the left until it says "Holiday Features - ON"
@@ -32,7 +32,7 @@
 > If you are playing in Minecraft 1.16 items should be showing up in the creative inventory and recipe book. But due to [MCPE-64487](https://bugs.mojang.com/browse/MCPE-64487 "MCPE-64487") Custom blocks do not show. 
 
 ### HOW TO GET THE PLANTS?
-> Plants should generate around your world if you set Experimental Gameplay option 'Creation of Custom Biomes' to ON. <sup>[2](#2)</sup>
+> Plants should generate around your world if you set the Experimental Gameplay option 'Creation of Custom Biomes' to ON. <sup>[2](#2)</sup>
 
 ***
 ## Datapack Edition
@@ -48,10 +48,10 @@
 > - Make sure you have the latest version installed. <sup>[1](#1)</sup>
 
 ### HOW DO I CRAFT THE FOOD?
-> Make sure you have "LPS Recipe Core API" installed. Once you have installed you can rename a crafting table to `Custom Crafting Table` or `Food Crafting Table` then place and use. This is beacuse the items use NBT (Named Binary Tags) which isnt supported inside the crafting table. To to make it craftable we had to make our own custom crafting table that can handle NBT.
+> Make sure you have "LPS Recipe Core API" installed. Once you have installed you can rename a crafting table to `Custom Crafting Table` or `Food Crafting Table` then place and use. This is because the items use NBT (Named Binary Tags) which isn't supported inside the crafting table. To to make it craftable we had to make our own custom crafting table that can handle NBT.
 
 ### HOW TO GET THE PLANTS?
-> Right now you are going to have to install a seperate datapack [More Plants](https://www.curseforge.com/minecraft/customization/more-plants-datapack) to get all the plants. Note that the World generation inside the pack is INDEV and their may be some lag issues.
+> Right now you are going to have to install a separate datapack [More Plants](https://www.curseforge.com/minecraft/customization/more-plants-datapack) to get all the plants. Note that the World generation inside the pack is INDEV and there may be some lag issues.
 
 ***
 ## Forge Edition
@@ -74,10 +74,10 @@
 
 ## Foot Notes
 ### 1
-> You can always get the latest up-to-date version using [MCPEDL](https://mcpedl.com/lots-more-food-bedrock-addon/) *(bedrock edition)* or [Curseforge](https://www.curseforge.com/minecraft/customization/lots-more-food-datapack) *(Datapack Edition & Forge Edition)*. Any other sites may not have the latest version and is recomended to only use MCPEDL and Curseforge.
+> You can always get the latest up-to-date version using [MCPEDL](https://mcpedl.com/lots-more-food-bedrock-addon/) *(bedrock edition)* or [Curseforge](https://www.curseforge.com/minecraft/customization/lots-more-food-datapack) *(Datapack Edition & Forge Edition)*. Any other sites may not have the latest version and are recommended to only use MCPEDL and Curseforge.
 
 ### 2
-> Right now you cannot get the saplings. You are going to have to stay their and harvest the fruit from the trees.
+> Right now you cannot get the saplings. You are going to have to stay there and harvest the fruit from the trees.
 
 ### 3
 > You can use [JEI (Just Enough Items)](https://www.curseforge.com/minecraft/mc-mods/jei) to see all the recipes.
