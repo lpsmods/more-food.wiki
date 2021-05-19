@@ -14,8 +14,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/americano.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Hot Beverage Cup](#hot-beverage-cup "morefood:hot_beverage_cup")
 - Obtainable: recipe
 ***
 
@@ -52,7 +53,12 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Restores: 
+- using_converts_to: [Beer Glass](#beer-glass "morefood:beer_glass")
 - Obtainable: recipe
+- Effects:
+    - speed 20 20
+    - nausea 15 1
+    - blindness 15 2
 ***
 
 #### Blue Cupcake
@@ -113,8 +119,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/cappuccino.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Hot Beverage Cup](#hot-beverage-cup "morefood:hot_beverage_cup")
 - Obtainable: recipe
 ***
 
@@ -122,8 +129,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/cereal.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: no
 - Restores: 
+- using_converts_to: [bowl](URL "minecraft:bowl")
 - Obtainable: recipe
 ***
 
@@ -169,6 +177,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Restores: 
+- using_converts_to: [Chicken Select Box](#chicken-select-box "morefood:chicken_select_box")
 - Obtainable: recipe
 ***
 
@@ -185,9 +194,14 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/cider.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Empty Tumbler Glass](#empty-tumbler-glass "morefood:empty_tumbler_glass")
 - Obtainable: recipe
+- Effects:
+    - speed 20 20
+    - nausea 15 1
+    - blindness 15 2
 ***
 
 #### Coconut Meat
@@ -203,8 +217,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/coconut_milk.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Bottle](#bottle "morefood:bottle")
 - Obtainable: recipe
 ***
 
@@ -223,6 +238,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Restores: 
+- using_converts_to: [Carton](#carton "morefood:carton")
 - Obtainable: recipe
 ***
 
@@ -233,15 +249,16 @@ This page is planned to be reformatted in the future.
 - Stackable: yes(64)
 - Obtainable: creative only
 - effects:
-    - hunger
+    - hunger 30 0
 ***
 
 #### Custard
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/custard.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: no
 - Restores: 
+- using_converts_to: [Bowl](URL "minecraft:bowl")
 - Obtainable: recipe
 ***
 
@@ -260,6 +277,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Restores: 
+- using_converts_to: [Fry Wrapper](#fry-wrapper "morefood:fry_wrapper")
 - Obtainable: recipe
 ***
 
@@ -368,6 +386,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Restores: 
+- using_converts_to: [Bowl](URL "minecraft:bowl")
 - Obtainable: recipe
 ***
 
@@ -384,8 +403,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/hot_cocoa.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Hot Beverage Cup](#hot-beverage-cup "morefood:hot_beverage_cup")
 - Obtainable: recipe
 ***
 
@@ -393,8 +413,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/hot_coffee.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Hot Beverage Cup](#hot-beverage-cup "morefood:hot_beverage_cup")
 - Obtainable: recipe
 ***
 
@@ -402,8 +423,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/hot_tea.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Hot Beverage Cup](#hot-beverage-cup "morefood:hot_beverage_cup")
 - Obtainable: recipe
 ***
 
@@ -429,8 +451,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/ice_bowl.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: no
 - Restores: 
+- using_converts_to: [Bowl](URL "minecraft:bowl")
 - Obtainable: recipe
 ***
 
@@ -492,8 +515,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/apple_icecrush.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Empty Icecrush Glass](#empty-icecrush-glass "morefood:empty_icecrush_glass")
 - Obtainable: recipe
 ***
 
@@ -501,8 +525,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/apple_raspberry_icecrush.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Empty Icecrush Glass](#empty-icecrush-glass "morefood:empty_icecrush_glass")
 - Obtainable: recipe
 ***
 
@@ -510,8 +535,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/berry_icecrush.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Empty Icecrush Glass](#empty-icecrush-glass "morefood:empty_icecrush_glass")
 - Obtainable: recipe
 ***
 
@@ -519,8 +545,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/grape_icecrush.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Empty Icecrush Glass](#empty-icecrush-glass "morefood:empty_icecrush_glass")
 - Obtainable: recipe
 ***
 
@@ -528,8 +555,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/lemon_icecrush.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Empty Icecrush Glass](#empty-icecrush-glass "morefood:empty_icecrush_glass")
 - Obtainable: recipe
 ***
 
@@ -537,8 +565,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/melon_icecrush.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Empty Icecrush Glass](#empty-icecrush-glass "morefood:empty_icecrush_glass")
 - Obtainable: recipe
 ***
 
@@ -546,8 +575,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/mixed_fruit_icecrush.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Empty Icecrush Glass](#empty-icecrush-glass "morefood:empty_icecrush_glass")
 - Obtainable: recipe
 ***
 
@@ -555,8 +585,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/strawberry_icecrush.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Empty Icecrush Glass](#empty-icecrush-glass "morefood:empty_icecrush_glass")
 - Obtainable: recipe
 ***
 
@@ -566,6 +597,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Restores: 
+- using_converts_to: [Jar](#jar "morefood:jar")
 - Obtainable: recipe
 ***
 
@@ -582,8 +614,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/apple_juice.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Empty Tumbler Glass](#empty-tumbler-glass "morefood:empty_tumbler_glass")
 - Obtainable: recipe
 ***
 
@@ -591,8 +624,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/berry_juice.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Empty Tumbler Glass](#empty-tumbler-glass "morefood:empty_tumbler_glass")
 - Obtainable: recipe
 ***
 
@@ -600,8 +634,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/grape_juice.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Empty Tumbler Glass](#empty-tumbler-glass "morefood:empty_tumbler_glass")
 - Obtainable: recipe
 ***
 
@@ -609,8 +644,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/lemon_juice.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Empty Tumbler Glass](#empty-tumbler-glass "morefood:empty_tumbler_glass")
 - Obtainable: recipe
 ***
 
@@ -618,8 +654,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/melon_juice.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Empty Tumbler Glass](#empty-tumbler-glass "morefood:empty_tumbler_glass")
 - Obtainable: recipe
 ***
 
@@ -627,8 +664,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/mixed_fruit_juice.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Empty Tumbler Glass](#empty-tumbler-glass "morefood:empty_tumbler_glass")
 - Obtainable: recipe
 ***
 
@@ -636,8 +674,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/orange_juice.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Empty Tumbler Glass](#empty-tumbler-glass "morefood:empty_tumbler_glass")
 - Obtainable: recipe
 ***
 
@@ -645,8 +684,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/strawberry_juice.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Empty Tumbler Glass](#empty-tumbler-glass "morefood:empty_tumbler_glass")
 - Obtainable: recipe
 ***
 
@@ -654,8 +694,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/tomato_juice.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Empty Tumbler Glass](#empty-tumbler-glass "morefood:empty_tumbler_glass")
 - Obtainable: recipe
 ***
 
@@ -674,6 +715,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Restores: 
+- using_converts_to: [Bottle](#bottle "morefood:bottle")
 - Obtainable: recipe
 ***
 
@@ -683,6 +725,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Restores: 
+- using_converts_to: [Hot Beverage Cup](#hot-beverage-cup "morefood:hot_beverage_cup")
 - Obtainable: recipe
 ***
 
@@ -690,8 +733,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/milk_carton.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Carton](#carton "morefood:carton")
 - Obtainable: recipe
 ***
 
@@ -708,8 +752,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/banana_milkshake.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Beverage Cup](#beverage-cup "morefood:beverage_cup")
 - Obtainable: recipe
 ***
 
@@ -717,8 +762,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/chocolate_milkshake.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Beverage Cup](#beverage-cup "morefood:beverage_cup")
 - Obtainable: recipe
 ***
 
@@ -726,8 +772,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/strawberry_milkshake.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Beverage Cup](#beverage-cup "morefood:beverage_cup")
 - Obtainable: recipe
 ***
 
@@ -735,7 +782,7 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/mocha.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
 - Obtainable: recipe
 ***
@@ -765,14 +812,21 @@ This page is planned to be reformatted in the future.
 - Stackable: yes(64)
 - Restores: 
 - Obtainable: recipe
+- Effects:
+    - instant_health 60 1
+    - resistance 240 0
+    - absorption 240 3
+    - strength 240 0
+    - haste 240 2
 ***
 
 #### Netherwart Chicken Soup
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/netherwart_chicken_soup.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: no
 - Restores: 
+- using_converts_to: [Bowl](URL "minecraft:bowl")
 - Obtainable: recipe
 ***
 
@@ -780,8 +834,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/netherwart_mushroom_soup.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: no
 - Restores: 
+- using_converts_to: [Bowl](URL "minecraft:bowl")
 - Obtainable: recipe
 ***
 
@@ -800,6 +855,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Restores: 
+- using_converts_to: [Bottle](#bottle "morefood:bottle")
 - Obtainable: recipe
 ***
 
@@ -816,8 +872,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/orange_jelly.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: no
 - Restores: 
+- using_converts_to: [Bowl](URL "minecraft:bowl")
 - Obtainable: recipe
 ***
 
@@ -1023,8 +1080,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/popcorn_bucket.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: no
 - Restores: 
+- using_converts_to: [Empty Popcorn Bucket](#empty-popcorn-bucket "morefood:empty_popcorn_bucket")
 - Obtainable: recipe
 ***
 
@@ -1032,7 +1090,7 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/ramen_noodles.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: no
 - Restores: 
 - Obtainable: recipe
 ***
@@ -1043,15 +1101,21 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Restores: 
+- using_converts_to: [Wine Glass](#wine-glass "morefood:wine_glass")
 - Obtainable: recipe
+- Effects:
+    - speed 20 20
+    - nausea 15 1
+    - blindness 15 2
 ***
 
 #### Rice Pudding
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/rice_pudding.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: no
 - Restores: 
+- using_converts_to: [Bowl](URL "minecraft:bowl")
 - Obtainable: recipe
 ***
 
@@ -1061,7 +1125,8 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Restores: 
-- Obtainable: recipe
+- Obtainable:
+    - drops when killing a [Zoglin](https://minecraft.fandom.com/wiki/Zoglin "minecraft:zoglin")
 ***
 
 #### Round Cheese
@@ -1110,20 +1175,25 @@ This page is planned to be reformatted in the future.
 ***
 
 #### Shroomlight Slices
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/shrromlight_slices.png?raw=true" alt="missing.png" width="128" height="128"/>
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/shrromlight_slice.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
 - Stackable: yes(64)
 - Restores: 
-- Obtainable: recipe
+- Obtainable:
+    - drops when breaking a [Shroomlight](https://minecraft.fandom.com/wiki/Shroomlight "minecraft:shroomlight") block
+
+- Effects:
+    - glowing <sup>[JE only]</sup>
 ***
 
 #### Smoothie Banana
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/banana_smoothie.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Empty Tumbler Glass](#empty-tumbler-glass "morefood:empty_tumbler_glass")
 - Obtainable: recipe
 ***
 
@@ -1131,8 +1201,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/berry_smoothie.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Empty Tumbler Glass](#empty-tumbler-glass "morefood:empty_tumbler_glass")
 - Obtainable: recipe
 ***
 
@@ -1140,8 +1211,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/grape_smoothie.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Empty Tumbler Glass](#empty-tumbler-glass "morefood:empty_tumbler_glass")
 - Obtainable: recipe
 ***
 
@@ -1149,8 +1221,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/mixed_fruit_smoothie.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Empty Tumbler Glass](#empty-tumbler-glass "morefood:empty_tumbler_glass")
 - Obtainable: recipe
 ***
 
@@ -1158,8 +1231,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/raspberry_smoothie.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Empty Tumbler Glass](#empty-tumbler-glass "morefood:empty_tumbler_glass")
 - Obtainable: recipe
 ***
 
@@ -1167,8 +1241,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/strawberry_smoothie.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Empty Tumbler Glass](#empty-tumbler-glass "morefood:empty_tumbler_glass")
 - Obtainable: recipe
 ***
 
@@ -1176,8 +1251,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/apple_soda.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Soda Can Empty](#soda-can-empty "morefood:soda_can_empty")
 - Obtainable: recipe
 ***
 
@@ -1185,8 +1261,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/berry_soda.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Soda Can Empty](#soda-can-empty "morefood:soda_can_empty")
 - Obtainable: recipe
 ***
 
@@ -1194,8 +1271,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/grape_soda.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Soda Can Empty](#soda-can-empty "morefood:soda_can_empty")
 - Obtainable: recipe
 ***
 
@@ -1203,8 +1281,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/lemon_soda.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Soda Can Empty](#soda-can-empty "morefood:soda_can_empty")
 - Obtainable: recipe
 ***
 
@@ -1212,8 +1291,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/orange_soda.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Soda Can Empty](#soda-can-empty "morefood:soda_can_empty")
 - Obtainable: recipe
 ***
 
@@ -1221,8 +1301,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/strawberry_soda.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Soda Can Empty](#soda-can-empty "morefood:soda_can_empty")
 - Obtainable: recipe
 ***
 
@@ -1230,8 +1311,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/spaghetti.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: no
 - Restores: 
+- using_converts_to: [Bowl](URL "minecraft:bowl")
 - Obtainable: recipe
 ***
 
@@ -1239,8 +1321,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/sparkling_water_bottle.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Glass Bottle](URL "minecraft:glass_bottle")
 - Obtainable: recipe
 ***
 
@@ -1248,8 +1331,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/strawberry_jelly.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: no
 - Restores: 
+- using_converts_to: [Bowl](URL "minecraft:bowl")
 - Obtainable: recipe
 ***
 
@@ -1331,6 +1415,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Restores: 
+- using_converts_to: [Bottle](#bottle "morefood:bottle")
 - Obtainable: recipe
 ***
 
@@ -1338,8 +1423,9 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/vanilla_latte.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Hot Beverage Cup](#hot-beverage-cup "morefood:hot_beverage_cup")
 - Obtainable: recipe
 ***
 
@@ -1392,9 +1478,14 @@ This page is planned to be reformatted in the future.
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/white_wine.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
-- Stackable: yes(64)
+- Stackable: yes(16)
 - Restores: 
+- using_converts_to: [Wine Glass](#wine-glass "morefood:wine_glass")
 - Obtainable: recipe
+- Effects:
+    - speed 20 20
+    - nausea 15 1
+    - blindness 15 2
 ***
 
 #### toast
@@ -1565,7 +1656,9 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Restores: 
-- Obtainable: recipe
+- Obtainable:
+    - drops when killing a [Squid](https://minecraft.fandom.com/wiki/Squid "minecraft:squid"), [Glow Squid](https://minecraft.fandom.com/wiki/Glow_Squid "minecraft:glow_squid") 
+    <sup>‌[upcoming: JE 1.17 & BE 1.17]</sup>
 ***
 
 #### Raw Batmeat
@@ -1574,7 +1667,8 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Restores: 
-- Obtainable: recipe
+- Obtainable:
+    - drops when killing a [Bat](https://minecraft.fandom.com/wiki/Bat "minecraft:bat")
 ***
 
 #### Raw Hoglin Meat
@@ -1583,7 +1677,8 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Restores: 
-- Obtainable: recipe
+- Obtainable:
+    - drops when killing a [Hoglin](https://minecraft.fandom.com/wiki/Hoglin "minecraft:hoglin")
 ***
 
 #### Banana
@@ -1592,7 +1687,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Restores: 
-- Obtainable: recipe
+- Obtainable: [World Generation](World%20Generation#Banana)
 ***
 
 #### Corn on Cob
@@ -1601,7 +1696,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Restores: 
-- Obtainable: recipe
+- Obtainable: [World Generation](World%20Generation#Corn)
 ***
 
 #### Dark Chocolate Covered Apple
@@ -1619,7 +1714,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Restores: 
-- Obtainable: recipe
+- Obtainable: [World Generation](World%20Generation#Gherkin)
 ***
 
 #### Grape
@@ -1628,7 +1723,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Restores: 
-- Obtainable: recipe
+- Obtainable: [World Generation](World%20Generation#Grape)
 ***
 
 #### Hops
@@ -1637,7 +1732,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Restores: 
-- Obtainable: recipe
+- Obtainable: [World Generation](World%20Generation#Hops)
 ***
 
 #### Lemon
@@ -1646,7 +1741,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Restores: 
-- Obtainable: recipe
+- Obtainable: [World Generation](World%20Generation#Lemon)
 ***
 
 #### Lettuce
@@ -1655,7 +1750,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Restores: 
-- Obtainable: recipe
+- Obtainable: [World Generation](World%20Generation#Lettuce)
 ***
 
 #### Milk Chocolate Covered Apple
@@ -1673,7 +1768,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Restores: 
-- Obtainable: recipe
+- Obtainable: [World Generation](World%20Generation#Olives)
 ***
 
 #### Onion
@@ -1682,7 +1777,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Restores: 
-- Obtainable: recipe
+- Obtainable: [World Generation](World%20Generation#Onion)
 ***
 
 #### Orange
@@ -1691,7 +1786,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Restores: 
-- Obtainable: recipe
+- Obtainable: [World Generation](World%20Generation#Orange)
 ***
 
 #### Pepper
@@ -1700,7 +1795,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Restores: 
-- Obtainable: recipe
+- Obtainable: [World Generation](World%20Generation#Pepper)
 ***
 
 #### Plum
@@ -1709,7 +1804,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Restores: 
-- Obtainable: recipe
+- Obtainable: [World Generation](World%20Generation#Plum)
 ***
 
 #### Raspberry
@@ -1718,7 +1813,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Restores: 
-- Obtainable: recipe
+- Obtainable: [World Generation](World%20Generation#Raspberry)
 ***
 
 #### Rice
@@ -1727,7 +1822,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Restores: 
-- Obtainable: recipe
+- Obtainable: [World Generation](World%20Generation#Rice)
 ***
 
 #### Strawberry
@@ -1736,7 +1831,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Restores: 
-- Obtainable: recipe
+- Obtainable: [World Generation](World%20Generation#Strawberry)
 ***
 
 #### Tea Leaves
@@ -1745,7 +1840,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Restores: 
-- Obtainable: recipe
+- Obtainable: [World Generation](World%20Generation#Tea)
 ***
 
 #### Tomato
@@ -1754,7 +1849,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Restores: 
-- Obtainable: recipe
+- Obtainable: [World Generation](World%20Generation#Tomato)
 ***
 
 #### Vanilla Pod
@@ -1763,7 +1858,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Restores: 
-- Obtainable: recipe
+- Obtainable: [World Generation](World%20Generation#Vanilla)
 ***
 
 #### White Chocolate Covered Apple
@@ -1784,7 +1879,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Obtainable: recipe
-- Useage: recipe ingredient
+- Usage: recipe ingredient
 ***
 
 #### Beverage Cup
@@ -1793,7 +1888,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Obtainable: recipe
-- Useage: recipe ingredient
+- Usage: recipe ingredient
 ***
 
 #### Bottle
@@ -1802,7 +1897,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Obtainable: recipe
-- Useage: recipe ingredient
+- Usage: recipe ingredient
 ***
 
 #### Bottled Beer
@@ -1811,7 +1906,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Obtainable: recipe
-- Useage: recipe ingredient
+- Usage: recipe ingredient
 ***
 
 #### Bottled Cider
@@ -1820,7 +1915,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Obtainable: recipe
-- Useage: recipe ingredient
+- Usage: recipe ingredient
 ***
 
 #### Bottled Red Wine
@@ -1829,7 +1924,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Obtainable: recipe
-- Useage: recipe ingredient
+- Usage: recipe ingredient
 ***
 
 #### Bottled White Wine
@@ -1838,7 +1933,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Obtainable: recipe
-- Useage: recipe ingredient
+- Usage: recipe ingredient
 ***
 
 #### Carton
@@ -1847,7 +1942,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Obtainable: recipe
-- Useage: recipe ingredient
+- Usage: recipe ingredient
 ***
 
 #### Cheese Bucket
@@ -1856,16 +1951,16 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Obtainable: recipe
-- Useage: recipe ingredient
+- Usage: recipe ingredient
 ***
 
 #### Chicken Select Box
-<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/chicken_select.png?raw=true" alt="missing.png" width="128" height="128"/>
+<img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/chicken_select_box.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
 - Stackable: yes(64)
 - Obtainable: recipe
-- Useage: recipe ingredient
+- Usage: recipe ingredient
 ***
 
 #### Chocolate Cake
@@ -1874,7 +1969,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Obtainable: recipe
-- Useage: recipe ingredient
+- Usage: recipe ingredient
 ***
 
 #### Empty Icecrush Glass
@@ -1883,7 +1978,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Obtainable: recipe
-- Useage: recipe ingredient
+- Usage: recipe ingredient
 ***
 
 #### Empty Popcorn Bucket
@@ -1892,7 +1987,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Obtainable: recipe
-- Useage: recipe ingredient
+- Usage: recipe ingredient
 ***
 
 #### Empty Tumbler Glass
@@ -1901,7 +1996,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Obtainable: recipe
-- Useage: recipe ingredient
+- Usage: recipe ingredient
 ***
 
 #### Empty Wedges Pot
@@ -1910,7 +2005,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Obtainable: recipe
-- Useage: recipe ingredient
+- Usage: recipe ingredient
 ***
 
 #### Fry Wrapping
@@ -1919,7 +2014,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Obtainable: recipe
-- Useage: recipe ingredient
+- Usage: recipe ingredient
 ***
 
 #### Gelatin Powder
@@ -1928,7 +2023,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Obtainable: recipe
-- Useage: recipe ingredient
+- Usage: recipe ingredient
 ***
 
 #### Hot Beverage Cup
@@ -1937,7 +2032,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Obtainable: recipe
-- Useage: recipe ingredient
+- Usage: recipe ingredient
 ***
 
 #### Icing
@@ -1946,7 +2041,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Obtainable: recipe
-- Useage: recipe ingredient
+- Usage: recipe ingredient
 ***
 
 #### Jar
@@ -1955,7 +2050,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Obtainable: recipe
-- Useage: recipe ingredient
+- Usage: recipe ingredient
 ***
 
 #### Rainbow Cake
@@ -1964,7 +2059,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Obtainable: recipe
-- Useage: recipe ingredient
+- Usage: recipe ingredient
 ***
 
 #### Red White Blue Cake
@@ -1973,7 +2068,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Obtainable: recipe
-- Useage: recipe ingredient
+- Usage: recipe ingredient
 ***
 
 #### Soda Can Empty
@@ -1982,7 +2077,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Obtainable: recipe
-- Useage: recipe ingredient
+- Usage: recipe ingredient
 ***
 
 #### Sparkling Water Bucket
@@ -1991,7 +2086,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Obtainable: recipe
-- Useage: recipe ingredient
+- Usage: recipe ingredient
 ***
 
 #### Starch
@@ -2000,7 +2095,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Obtainable: recipe
-- Useage: recipe ingredient
+- Usage: recipe ingredient
 ***
 
 #### Sub Wrapper
@@ -2009,7 +2104,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Obtainable: recipe
-- Useage: recipe ingredient
+- Usage: recipe ingredient
 ***
 
 #### Wine Glass
@@ -2018,7 +2113,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Obtainable: recipe
-- Useage: recipe ingredient
+- Usage: recipe ingredient
 ***
 
 #### Wooden Knife
@@ -2027,7 +2122,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Obtainable: recipe
-- Useage: recipe tool, weapon
+- Usage: recipe tool, weapon
 ***
 
 #### Stone Knife
@@ -2036,7 +2131,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Obtainable: recipe
-- Useage: recipe tool, weapon
+- Usage: recipe tool, weapon
 ***
 
 #### Iron Knife
@@ -2045,7 +2140,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Obtainable: recipe
-- Useage: recipe tool, weapon
+- Usage: recipe tool, weapon
 ***
 
 #### Gold Knife
@@ -2054,7 +2149,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Obtainable: recipe
-- Useage: recipe tool, weapon
+- Usage: recipe tool, weapon
 ***
 
 #### Diamond Knife
@@ -2063,7 +2158,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Obtainable: recipe
-- Useage: recipe tool, weapon
+- Usage: recipe tool, weapon
 ***
 
 #### Emerald Knife
@@ -2072,16 +2167,16 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Obtainable: recipe
-- Useage: recipe tool, weapon
+- Usage: recipe tool, weapon
 ***
 
-#### Copper Knife (coming soon!)
+#### Copper Knife <sup>‌[upcoming: JE 1.17 & BE 1.17]</sup>
 <img src="https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/items/copper_knife.png?raw=true" alt="missing.png" width="128" height="128"/>
 
 - Renewable: yes
 - Stackable: yes(64)
 - Obtainable: recipe
-- Useage: recipe tool, weapon
+- Usage: recipe tool, weapon
 ***
 
 #### Wooden Spoon
@@ -2090,7 +2185,7 @@ This page is planned to be reformatted in the future.
 - Renewable: yes
 - Stackable: yes(64)
 - Obtainable: recipe
-- Useage: recipe tool
+- Usage: recipe tool
 ***
 
 
