@@ -166,10 +166,13 @@
         - [River](https://minecraft.fandom.com/wiki/River "minecraft:river")
     
 ***
-[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/barley_crop_plot.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/barley_crop_plot.png "minecraft:barley_crop_plot")
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/small_plot_barley.gif?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/small_plot_barley.gif "minecraft:small_plot_barley")
+
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/large_plot_barley.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/large_plot_barley.png "minecraft:large_plot_barley")
 
 #### Barley
 - Type: crop_plot
+- Varients: small_plot1, small_plot2, small_plot3, large_plot
 - Drops: [barley](Plants#barley "morefood:barley")
 - Renewable: yes
 - Biome Tags: 
@@ -184,10 +187,12 @@
         - [River](https://minecraft.fandom.com/wiki/River "minecraft:river")
     
 ***
-[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/corn_crop_plot.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/corn_crop_plot.png "minecraft:corn_crop_plot")
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/small_plot_corn.gif?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/small_plot_corn.gif "minecraft:small_plot_corn")
 
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/large_plot_corn.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/large_plot_corn.png "minecraft:large_plot_corn")
 #### Corn
 - Type: crop_plot
+- Varients: small_plot1, small_plot2, small_plot3, large_plot
 - Drops: [corn on cob](Items#corn-on-cob "morefood:corn_on_cob"), [corn](Plants#corn "morefood:corn")
 - Renewable: yes
 - Biome Tags: 
@@ -202,10 +207,12 @@
         - [River](https://minecraft.fandom.com/wiki/River "minecraft:river")
     
 ***
-[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/hops_crop_plot.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/hops_crop_plot.png "minecraft:hops_crop_plot")
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/small_plot_hops.gif?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/small_plot_hops.gif "minecraft:small_plot_hops")
 
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/large_plot_hops.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/large_plot_hops.png "minecraft:large_plot_hops")
 #### Hops
 - Type: crop_plot
+- Varients: small_plot1, small_plot2, small_plot3, large_plot
 - Drops: [hops](Items#hops "morefood:hops"), [hop seeds](Plants#hop_seeds "morefood:hop_seeds")
 - Renewable: yes
 - Biome Tags: 
@@ -220,10 +227,12 @@
         - [River](https://minecraft.fandom.com/wiki/River "minecraft:river")
     
 ***
-[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/lettuce_crop_plot.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/lettuce_crop_plot.png "minecraft:lettuce_crop_plot")
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/small_plot_lettuce.gif?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/small_plot_lettuce.gif "minecraft:small_plot_lettuce")
 
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/large_plot_lettuce.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/large_plot_lettuce.png "minecraft:large_plot_lettuce")
 #### Lettuce
 - Type: crop_plot
+- Varients: small_plot1, small_plot2, small_plot3, large_plot
 - Drops: [lettuce](Items#lettuce "morefood:lettuce"), [lettuce seeds](Plants#lettuce-seeds "morefood:lettuce_seeds")
 - Renewable: yes
 - Biome Tags: 
@@ -238,10 +247,12 @@
         - [River](https://minecraft.fandom.com/wiki/River "minecraft:river")
     
 ***
-[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/onion_crop_plot.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/onion_crop_plot.png "minecraft:onion_crop_plot")
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/small_plot_onion.gif?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/small_plot_onion.gif "minecraft:small_plot_onion")
 
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/large_plot_onion.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/large_plot_onion.png "minecraft:large_plot_onion")
 #### Onion
 - Type: crop_plot
+- Varients: small_plot1, small_plot2, small_plot3, large_plot
 - Drops: [onion](Items#onion "morefood:onion"), [onion seeds](Plants#onion-seeds "morefood:onion_seeds")
 - Renewable: yes
 - Biome Tags: 
@@ -256,10 +267,12 @@
         - [River](https://minecraft.fandom.com/wiki/River "minecraft:river")
 
 ***
-[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/rice_crop_plot.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/rice_crop_plot.png "minecraft:rice_crop_plot")
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/small_plot_rice.gif?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/small_plot_rice.gif "minecraft:small_plot_rice")
 
+[![missing.png](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/large_plot_rice.png?raw=true)](https://github.com/legopitstop/Lots-More-Food-Mods/blob/main/.github/ASSETS/features/large_plot_rice.png "minecraft:large_plot_rice")
 #### Rice
 - Type: crop_plot
+- Varients: small_plot1, small_plot2, small_plot3, large_plot
 - Drops: [rice](Items#rice "morefood:rice"), [rice seeds](Plants#rice-seeds "morefood:rice_seeds")
 - Renewable: yes
 - Biome Tags: 
