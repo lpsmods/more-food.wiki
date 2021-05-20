@@ -2,21 +2,21 @@
 
 Lot's More Food (or More Food Addon in Bedrock Edition) is a mod by [Legopitstop]() that adds many types of food, crops, saplings, bushes, knives, and other food-related items.
 
-## Table Of Contents
-- [Home](Home "Open `home`")
-    - [Supported Languages](#Supported-Languages "Open `Supported Languages`")
-    - [External links](#External-links "Open `External links`")
-- [Meet The Team](Meet-The-Team "open `Meet The Team`")
-- [Items](Items "Open `items`")
-- [Blocks](Blocks "Open `blocks`")
-- [Plants](Plants "Open `plants`")
-- [World Generation](World-Generation "Open `world_generation`")
-- [Editions](Editions "Open `Editions`")
-- [Changelogs](Changelogs "Open `Changelogs`")
-    - [Legacy logs](Legacy-Changelogs "Open `Legacy Changelogs`")
-- [FAQ](FAQ "Open `FAQ`")
-- [History](History "open `History`")
-- [Other](Other "Open `other`")
+| Table Of Contents |
+| :---------------- |
+| [Home](Home) |
+| - [Supported Languages](#supported-languages) |
+| [Meet The Team](Meet-The-Team) |
+| [Items](Items) |
+| [Blocks](Blocks) |
+| [Plants](Plants) |
+| [World Generation](World-Generation) |
+| [Editions](Editions) |
+| [Changelogs](Changelogs) |
+| - [Legacy Logs](Legacy-Changelogs) |
+| [FAQ](FAQ) |
+| [History](History) |
+| [Other](Other) |
 
 [Back to top](#)
 ## Supported Languages
