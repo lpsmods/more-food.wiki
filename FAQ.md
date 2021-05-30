@@ -17,6 +17,16 @@
 > - Do you have the resource and behavior pack installed on the world.
 > - Do you have the latest version of the addon? <sup>[1](#1)</sup>
 
+### BREAKING THE CROP DOESN'T YIELD ANYTHING.
+> Things to try/check
+> - Uninstall and reinstall the addon
+> - Make sure you are using the latest version of the addon
+> - If you are creative, it will not drop anything when you break the block.
+> - Try breaking the block in survival.
+> - If none of these steps check and make sure it isn't a bug or contact Legopitstop via Discord.
+> 
+> Note that it must be a mature (last growth stage) for it to drop the main crop item.
+
 ### WHERE IS THE CUSTOM CRAFTING TABLE?
 > In Bedrock edition their is no custom crafting table. Use the regular *Minecraft* [Crafting Table](https://minecraft.fandom.com/wiki/Crafting_Table "minecraft:crafting_table")
 
